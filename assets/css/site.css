@@ -151,7 +151,7 @@ li>.inline-link{display:inline-block;padding:12px 0;margin:-12px 0}   /* veća d
 @keyframes pageIn{from{opacity:0;transform:translateY(12px)}}
 .page-head .lead+.btn,.page-head .head-cta{margin-top:32px}
 .crumbs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:28px;font-size:.875rem;color:var(--muted)}
-.crumbs li+li::before{content:"/villa-salute/";margin-right:6px;color:var(--line)}
+.crumbs li+li::before{content:"/";margin-right:6px;color:var(--line)}
 .crumbs a{text-decoration:none;padding:6px 0}
 .crumbs a:hover{text-decoration:underline}
 .page-photo{margin:0 12px;border-radius:24px;overflow:hidden;height:min(64svh,620px);animation:heroClip .9s var(--ease-out) both}

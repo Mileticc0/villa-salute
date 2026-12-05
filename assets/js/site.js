@@ -258,7 +258,7 @@
       var W = view.clientWidth, H = view.clientHeight, n = Math.pow(2, z), ox = cx - W / 2, oy = cy - H / 2, need = {};
       for (var tx = Math.floor(ox / T); tx <= Math.floor((ox + W) / T); tx++)
         for (var ty = Math.max(0, Math.floor(oy / T)); ty <= Math.min(n - 1, Math.floor((oy + H) / T)); ty++) {
-          var k = z + '/villa-salute/' + (((tx % n) + n) % n) + '/villa-salute/' + ty, key = k + '@' + tx, im = tiles[key];
+          var k = z + '/' + (((tx % n) + n) % n) + '/' + ty, key = k + '@' + tx, im = tiles[key];
           need[key] = 1;
           if (!im) {
             im = tiles[key] = new Image(256, 256); im.alt = ''; im.decoding = 'async'; im.draggable = false;
