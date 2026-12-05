@@ -1,0 +1,1054 @@
+{
+  "lang": "en",
+  "htmlLang": "en",
+  "ogLocale": "en_GB",
+  "label": "EN",
+  "name": "English",
+  "ui": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "logoAria": "Vila Salute, home",
+    "menu": "Menu",
+    "mainNav": "Main menu",
+    "book": "Book",
+    "bookRoom": "Book a room",
+    "bookThis": "Book this room",
+    "call": "Call",
+    "quick": "Quick actions",
+    "seeRooms": "See the rooms",
+    "seeRoom": "See the room",
+    "from": "from",
+    "perNight": "per night",
+    "guests1": "guest",
+    "guests2": "guests",
+    "guests5": "guests",
+    "room1": "Room",
+    "roomN": "Rooms",
+    "no": "no.",
+    "allRooms": "All rooms",
+    "gallery": "Gallery",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "morePhotos": "photos",
+    "openPhoto": "Open photo",
+    "tickerAria": "Vila Salute at a glance",
+    "tickerPause": "Pause the ticker",
+    "tickerPlay": "Play the ticker",
+    "copy": "Copy",
+    "copied": "Copied",
+    "booking": "review on Booking.com",
+    "oldSite": "from the previous website",
+    "prevReview": "Previous review",
+    "nextReview": "Next review",
+    "allReviews": "All reviews on Booking.com",
+    "priceNote": "Indicative prices from the previous website. You will see the exact price for your dates when booking.",
+    "footContact": "Contact",
+    "footPages": "Stay",
+    "footMore": "Useful",
+    "footPay": "Card payments. You enter card details only on the bank's secure page.",
+    "footRights": "Vila Salute, Niš",
+    "reception": "Reception 24/7",
+    "checkout": "Check-out until 14:00",
+    "checkin": "Check-in from",
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "errReq": "This field is required.",
+    "errEmail": "Please enter a valid email address.",
+    "formOk": "Thank you! Your message has been sent, we will reply soon.",
+    "formErr": "The message was not sent. Please try again or call us.",
+    "desc": {
+      "living": "living area",
+      "bed": "sleeping area",
+      "jacuzzi": "jacuzzi",
+      "bath": "bathroom",
+      "tv": "TV wall",
+      "detail": "detail",
+      "room": "room",
+      "view": "view towards the bathroom"
+    },
+    "altTpl": "{room} at Vila Salute, Niš – {desc}",
+    "cat": {
+      "sve": "All",
+      "sobe": "Rooms",
+      "kupatila": "Bathrooms",
+      "dvoriste": "Courtyard",
+      "objekat": "The house"
+    },
+    "cal": {
+      "title": "Available dates",
+      "arrival": "Arrival",
+      "departure": "Departure",
+      "nights1": "night",
+      "nights2": "nights",
+      "nights5": "nights",
+      "pick": "Choose your arrival date",
+      "pickOut": "Choose your departure date",
+      "free": "Available",
+      "busy": "Booked",
+      "few": "Last room left",
+      "sel": "Your stay",
+      "prevM": "Previous month",
+      "nextM": "Next month",
+      "total": "Total",
+      "clear": "Clear",
+      "demo": "DEMO",
+      "demoNote": "Sample data is shown until the calendar is connected to Booking.com.",
+      "busyRange": "No room of this type is free for the whole period. Please choose other dates.",
+      "loading": "Loading available dates…",
+      "dows": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr",
+        "Sa",
+        "Su"
+      ],
+      "months": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "free1": "room free",
+      "freeN": "rooms free"
+    },
+    "priceTpl": "from €{n}",
+    "country": "Serbia",
+    "crumbsAria": "Breadcrumb",
+    "bookDates": "Book these dates",
+    "roomTitle": "{name} in Niš – Vila Salute",
+    "galleryFilter": "Filter photos",
+    "langPick": "Language"
+  },
+  "nav": [
+    [
+      "sobe",
+      "Rooms"
+    ],
+    [
+      "cene",
+      "Prices"
+    ],
+    [
+      "sadrzaji",
+      "Amenities"
+    ],
+    [
+      "galerija",
+      "Gallery"
+    ],
+    [
+      "lokacija",
+      "Location"
+    ],
+    [
+      "kontakt",
+      "Contact"
+    ]
+  ],
+  "footNav": [
+    [
+      "sobe",
+      "All rooms"
+    ],
+    [
+      "cene",
+      "Prices and policies"
+    ],
+    [
+      "dzakuzi",
+      "Rooms with a Jacuzzi"
+    ],
+    [
+      "porodice",
+      "Family accommodation"
+    ],
+    [
+      "aerodrom",
+      "Stay near Niš Airport"
+    ],
+    [
+      "vodic",
+      "Things to see in Niš"
+    ],
+    [
+      "galerija",
+      "Gallery"
+    ]
+  ],
+  "footMore": [
+    [
+      "o-nama",
+      "About us"
+    ],
+    [
+      "faq",
+      "FAQ"
+    ],
+    [
+      "lokacija",
+      "Getting here"
+    ],
+    [
+      "rezervacija",
+      "Booking"
+    ]
+  ],
+  "legalNav": [
+    [
+      "uslovi",
+      "Terms of purchase"
+    ],
+    [
+      "otkazivanje",
+      "Cancellation and refunds"
+    ],
+    [
+      "privatnost",
+      "Privacy"
+    ],
+    [
+      "kolacici",
+      "Cookies"
+    ]
+  ],
+  "facts": [
+    "Free private parking",
+    "Reception 24/7",
+    "Airport 3 km away",
+    "Jacuzzi in the lux rooms",
+    "Fast WiFi",
+    "Air conditioning in every room",
+    "Courtyard with parasols"
+  ],
+  "rooms": {
+    "lux": {
+      "name": "Lux room with jacuzzi",
+      "short": "Lux room",
+      "beds": "King-size bed and living area",
+      "special": "Jacuzzi in the room",
+      "teaser": "Five rooms with a jacuzzi, a king-size bed and a separate living area.",
+      "h1": "Lux room <i>with jacuzzi</i> in Niš",
+      "lead": "A jacuzzi in the room, a king-size bed and a living area with a sofa. Five rooms like this, each furnished a little differently.",
+      "body": [
+        "In a lux room the sleeping area has a king-size bed and the living area a sofa and a table. The hydromassage bathtub (jacuzzi) is in the room itself, next to a bathroom with a shower.",
+        "There are five lux rooms (numbers 7, 8, 9, 10 and 11). They differ in furniture and colour: blue velvet and greenery in one, cream tones and a wooden partition in another. All of them are in the photos below."
+      ],
+      "priceNote": "Rooms 7, 8 and 10 from €50, rooms 9 and 11 from €60 per night."
+    },
+    "romanticna": {
+      "name": "Romantic double room",
+      "short": "Romantic room",
+      "beds": "Queen bed",
+      "special": "Balcony",
+      "teaser": "A room for two with a queen bed and a balcony.",
+      "h1": "Romantic room <i>with a balcony</i>",
+      "lead": "A room for two with a queen bed, floral wallpaper and a balcony.",
+      "body": [
+        "There is one romantic room (number 6). It has a queen bed, a balcony and a private bathroom, furnished in warmer tones with floral wallpaper.",
+        "A good choice for a couple who want something nicer than a standard double and do not need a jacuzzi."
+      ]
+    },
+    "porodicna": {
+      "name": "Family room",
+      "short": "Family room",
+      "beds": "Five beds",
+      "special": "Private bathroom",
+      "teaser": "Five beds in one room, for a family or a group on the road.",
+      "h1": "Family room <i>for five</i>",
+      "lead": "Five beds in one room and a private bathroom. For a family, friends or a work crew on the road.",
+      "body": [
+        "The family room (number 1) sleeps up to five. Some of the beds are bunk beds, as in the photos, which leaves room for bags and a wardrobe.",
+        "The room has a private bathroom with a shower, air conditioning and a TV. Parking is free, which helps when you travel with a lot of luggage."
+      ]
+    },
+    "trokrevetna": {
+      "name": "Triple room",
+      "short": "Triple room",
+      "beds": "Double bed and single bed",
+      "special": "Private bathroom",
+      "teaser": "A double and a single bed, for three.",
+      "h1": "Triple room <i>in Niš</i>",
+      "lead": "A double and a single bed, a private bathroom and air conditioning. For three, or for two who want more space.",
+      "body": [
+        "There are two triple rooms (numbers 4 and 5). Each has a double bed and a single bed, a private bathroom with a shower, air conditioning and a TV.",
+        "The rooms differ in wall colour; both are in the photos below."
+      ]
+    },
+    "dvokrevetna": {
+      "name": "Twin room",
+      "short": "Twin room",
+      "beds": "Two single beds",
+      "special": "Private bathroom",
+      "teaser": "Two single beds, for colleagues on a business trip or friends.",
+      "h1": "Twin room <i>with two single beds</i>",
+      "lead": "Two single beds, a desk and a private bathroom. The most affordable room at Vila Salute.",
+      "body": [
+        "There are two twin rooms, numbers 2 and 3. Each has two single beds, a desk, a TV, air conditioning and a private bathroom with a shower.",
+        "Good for colleagues on a business trip and friends who would rather not share a bed."
+      ]
+    }
+  },
+  "roomFeatures": [
+    "Private bathroom with shower",
+    "Free toiletries",
+    "Air conditioning",
+    "Flat-screen TV",
+    "Free fast WiFi",
+    "Coffee and tea maker",
+    "Safe",
+    "Desk",
+    "Bed linen and towels",
+    "Non-smoking room"
+  ],
+  "roomFacts": {
+    "guests": "Guests",
+    "beds": "Beds",
+    "special": "Special",
+    "units": "Rooms of this type",
+    "size": "Size",
+    "price": "Price"
+  },
+  "roomHeads": {
+    "about": "About the room",
+    "equip": "In the room",
+    "facts": "At a glance",
+    "cal": "Available dates for this room",
+    "other": "Other rooms",
+    "gallery": "Photos of the room"
+  },
+  "reviews": [
+    [
+      "Jovanović",
+      "Serbia",
+      "Boravak je bio apsolutno savršen! Hotel je izuzetno čist, sobe su prostrane, moderno uređene i veoma udobne. Osoblje je neverovatno ljubazno, profesionalno i uvek spremno da pomogne sa osmehom. Lokacija je odlična i dobro povezana sa centrom.",
+      "sr"
+    ],
+    [
+      "Djulejic",
+      "Italy",
+      "Ljubazno osoblje, udoban smeštaj, lepa popločana bašta sa suncobranima, dobar enterijer, pristup objektu, parking-mesto.",
+      "sr"
+    ],
+    [
+      "Vieira",
+      "Portugal",
+      "Perfect! People are very nice and kind, the room is very clean and comfortable. Thank you so much!",
+      "en"
+    ],
+    [
+      "Brigitta",
+      "Romania",
+      "Clean, 24h front desk, private parking. Good for transit stay.",
+      "en"
+    ],
+    [
+      "Oliver",
+      "Serbia",
+      "Domaćin vrh, svaka čast. Sve pohvale, uredno, čisto.",
+      "sr"
+    ],
+    [
+      "Milan",
+      "Serbia",
+      "Profesionalan odnos osoblja, potpuno transparentno i super komunikacija.",
+      "sr"
+    ],
+    [
+      "Milos",
+      "Serbia",
+      "Sve mi se dopalo, sve preporuke za hotel i za vlasnika.",
+      "sr"
+    ]
+  ],
+  "oldReviews": [
+    [
+      "Goran",
+      "Serbia",
+      "Praised the friendly staff, the cleanliness and the warm welcome."
+    ],
+    [
+      "Andrzej",
+      "Poland",
+      "Singled out the service, easy access and clean rooms."
+    ],
+    [
+      "Tatiana",
+      "Bulgaria",
+      "Mentioned the 24h reception, parking, spacious modern rooms and good WiFi."
+    ]
+  ],
+  "pages": {
+    "index": {
+      "title": "Guest House in Niš, Serbia with Parking – Vila Salute",
+      "description": "Vila Salute guest house in Niš: 11 rooms, lux rooms with jacuzzi, free parking, 24/7 reception, 3 km from Niš Airport. Book direct.",
+      "h1a": "Rooms in Niš,",
+      "h1b": "some with a jacuzzi",
+      "lead": "Eleven rooms, from a twin room to a lux room with jacuzzi. Free parking, reception 24/7 and the airport 3 km away.",
+      "roomsH": "Five room types",
+      "roomsP": "Each has its own bathroom, air conditioning, a TV and a coffee and tea maker. Prices are per night.",
+      "whyH": "The house at a glance",
+      "why": [
+        "Free private parking",
+        "Reception 24/7, even if you arrive at midnight",
+        "Niš Constantine the Great Airport 3&nbsp;km away",
+        "A <em>jacuzzi</em> in every lux room",
+        "Air conditioning, fast WiFi and a coffee maker in every room"
+      ],
+      "whyLink": "All amenities and services",
+      "houseH": "The house, courtyard and&nbsp;bathrooms",
+      "houseLink": "Full gallery",
+      "revH": "What guests say",
+      "revP": "Real reviews, quoted word for word from Booking.com (some in Serbian). Swipe a card or use the arrows.",
+      "locH": "Dimitrija Tucovića 153, Niš",
+      "locP": "Close to the motorway and Constantine the Great Airport, with a city bus stop in front of the house. For a stop on the road and for a weekend in the city.",
+      "locLink": "Getting here",
+      "closeA": "See you",
+      "closeB": "in Niš."
+    },
+    "sobe": {
+      "title": "Rooms in Niš – Jacuzzi, Family, Twin | Vila Salute",
+      "description": "Five room types at Vila Salute in Niš: lux room with jacuzzi, romantic, family room for 5, triple and twin. Prices from €28 per night.",
+      "h1": "Rooms <i>at Vila Salute</i>",
+      "lead": "Eleven rooms in five types. All have a private bathroom, air conditioning, a TV, fast WiFi and a coffee and tea maker.",
+      "compare": "Every room has the same basics",
+      "compareP": "The difference is in size, beds and whether the room has a jacuzzi or a balcony."
+    },
+    "rezervacija": {
+      "title": "Book a Room in Niš – Vila Salute | Direct Booking",
+      "description": "Choose a room and dates in the calendar, see the total price and book Vila Salute in Niš directly: card deposit or an enquiry without payment.",
+      "h1": "Booking",
+      "lead": "Choose a room and dates. We calculate the price straight away; confirm with a card deposit or send an enquiry without paying.",
+      "s1": "Room",
+      "s2": "Dates",
+      "s3": "Your details",
+      "s4": "How would you like to confirm",
+      "fName": "First name",
+      "fSurname": "Last name",
+      "fEmail": "Email",
+      "fPhone": "Phone",
+      "fPhoneHint": "With country code, e.g. +49 …",
+      "fGuests": "Number of guests",
+      "fNote": "Note",
+      "fNoteHint": "Arrival time, a baby cot, anything we should know.",
+      "payTitle": "Pay a deposit by card",
+      "payText": "You pay {pct}% now on the bank's secure page. The rest on arrival.",
+      "inqTitle": "Send an enquiry without payment",
+      "inqText": "We check availability and get back to you by email or phone.",
+      "terms": "I have read the <a href='{uslovi}'>terms of purchase</a> and the <a href='{otkazivanje}'>cancellation policy</a> and I agree to them.",
+      "submitPay": "Continue to payment",
+      "submitInq": "Send enquiry",
+      "sumTitle": "Your booking",
+      "sumRoom": "Room",
+      "sumIn": "Arrival",
+      "sumOut": "Departure",
+      "sumNights": "Nights",
+      "sumPrice": "Price per night",
+      "sumTotal": "Total",
+      "sumDeposit": "Deposit now",
+      "sumEmpty": "Choose a room and dates.",
+      "secure": "You never enter card details on our website: payment takes place on the bank's secure page (3D Secure).",
+      "convNote": "The final amount is calculated by the server from the current price list, not by your browser.",
+      "errDates": "Please choose arrival and departure dates.",
+      "errRoom": "Please choose a room.",
+      "errTerms": "Please confirm that you have read the terms.",
+      "sending": "Sending…",
+      "inqOk": "Your enquiry has been sent. Reference: {ref}. We will be in touch soon.",
+      "apiDown": "The booking system is not available right now. Please call +381 65 940 0200 or email vilasalutelux@gmail.com."
+    },
+    "cene": {
+      "title": "Room Prices in Niš and House Policies | Vila Salute",
+      "description": "Vila Salute room prices per night, check-in and check-out, children, pets, deposit, cancellation and payment methods.",
+      "h1": "Prices <i>and policies</i>",
+      "lead": "Prices are per room per night, not per person. You will see the exact amount for your dates in the booking calendar.",
+      "thRoom": "Room",
+      "thGuests": "Guests",
+      "thBeds": "Beds",
+      "thPrice": "Per night",
+      "termsH": "House policies",
+      "terms": [
+        [
+          "Check-in",
+          "From [OD KLIJENTA]"
+        ],
+        [
+          "Check-out",
+          "Until 14:00 <!-- POTVRDITI SA KLIJENTOM -->"
+        ],
+        [
+          "Children",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Pets",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Deposit",
+          "Online bookings require a deposit of [OD KLIJENTA – suggested 30%] of the stay, the rest is paid on arrival."
+        ],
+        [
+          "Cancellation",
+          "[OD KLIJENTA] Details on the <a href='{otkazivanje}'>Cancellation and refunds</a> page."
+        ],
+        [
+          "Payment on arrival",
+          "By card. Cash: [OD KLIJENTA]"
+        ],
+        [
+          "Online payment",
+          "Visa, Mastercard, Maestro and DinaCard, on the bank's secure page."
+        ],
+        [
+          "City tax",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Currency",
+          "Prices are shown in euros. Charged in: [OD KLIJENTA – RSD or EUR]. See the currency conversion note in the <a href='{uslovi}'>terms of purchase</a>."
+        ]
+      ]
+    },
+    "sadrzaji": {
+      "title": "Amenities – Parking, 24/7 Reception, WiFi | Vila Salute Niš",
+      "description": "Free private parking, 24/7 reception, fast WiFi, a bar, a courtyard with parasols, luggage storage and day trips at Vila Salute in Niš.",
+      "h1": "Amenities <i>and services</i>",
+      "lead": "Everything included with your room, unless stated otherwise.",
+      "groups": [
+        [
+          "Arrival and parking",
+          [
+            [
+              "Free private parking",
+              "For Vila Salute guests. <!-- POTVRDITI: number of spaces --> "
+            ],
+            [
+              "Reception 24/7",
+              "You can arrive late at night or early in the morning."
+            ],
+            [
+              "Luggage storage",
+              "If you arrive before check-in or travel on after check-out."
+            ],
+            [
+              "Airport transfer",
+              "[OD KLIJENTA]"
+            ]
+          ]
+        ],
+        [
+          "In the room",
+          [
+            [
+              "Private bathroom",
+              "Shower, free toiletries, towels."
+            ],
+            [
+              "Air conditioning and TV",
+              "Air conditioning and a flat-screen TV in every room."
+            ],
+            [
+              "Fast WiFi",
+              "Free; guests rated it 8.8 on Booking.com."
+            ],
+            [
+              "Coffee and tea",
+              "A coffee and tea maker in every room."
+            ],
+            [
+              "Safe and desk",
+              "In the rooms."
+            ],
+            [
+              "Jacuzzi",
+              "A hydromassage bathtub in all five lux rooms."
+            ]
+          ]
+        ],
+        [
+          "Shared spaces",
+          [
+            [
+              "Bar",
+              "For a drink and a chat. <!-- POTVRDITI: bar opening hours --> "
+            ],
+            [
+              "Courtyard and terrace",
+              "A paved courtyard with greenery and parasols."
+            ],
+            [
+              "Shared lounge",
+              "For a break between plans."
+            ]
+          ]
+        ],
+        [
+          "Other",
+          [
+            [
+              "Day trips",
+              "We help organise trips around Niš and the region."
+            ],
+            [
+              "Card payments",
+              "On arrival, and an online deposit when booking."
+            ],
+            [
+              "Languages",
+              "Staff speak Serbian, English, Croatian and Macedonian."
+            ],
+            [
+              "Non-smoking rooms",
+              "Smoking is not allowed in the rooms."
+            ]
+          ]
+        ]
+      ]
+    },
+    "galerija": {
+      "title": "Gallery – Rooms, Bathrooms and Courtyard | Vila Salute Niš",
+      "description": "Photos of Vila Salute in Niš: lux rooms with jacuzzi, family, triple and twin rooms, bathrooms, the courtyard and the house.",
+      "h1": "Gallery",
+      "lead": "All photos are of Vila Salute. Click a photo to see it full screen."
+    },
+    "lokacija": {
+      "title": "Getting Here – Dimitrija Tucovića 153, Niš | Vila Salute",
+      "description": "Vila Salute is at Dimitrija Tucovića 153, Niš, 3 km from Constantine the Great Airport and close to the motorway. Map and directions.",
+      "h1": "Getting <i>here</i>",
+      "lead": "Dimitrija Tucovića 153, 18000 Niš, Serbia. Close to the motorway, 3 km from the airport, with a city bus stop in front of the house.",
+      "openMaps": "Open in Google Maps",
+      "ways": [
+        [
+          "From the motorway",
+          "Guests tell us we are close to the motorway, which makes Vila Salute handy for a night on the road through Serbia. Exact exit directions: [OD KLIJENTA]. Enter in your navigation: Dimitrija Tucovića 153, Niš."
+        ],
+        [
+          "From Constantine the Great Airport",
+          "The airport is 3 km away. A taxi is the quickest option. Airport transfer: [OD KLIJENTA]."
+        ],
+        [
+          "From the city centre",
+          "[OD KLIJENTA – distance and recommended route to the centre]"
+        ],
+        [
+          "By city bus",
+          "There is a city bus stop in front of the house. Lines: [OD KLIJENTA]."
+        ],
+        [
+          "Parking",
+          "Free private parking for guests."
+        ]
+      ],
+      "mapAria": "Map of the area around Vila Salute. Drag to move.",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "recenter": "Back to Vila Salute",
+      "directions": "Get directions",
+      "pins": {
+        "airport": "Constantine the Great Airport",
+        "centre": "King Milan Square",
+        "fortress": "Niš Fortress"
+      }
+    },
+    "vodic": {
+      "title": "Things to See in Niš, Serbia – Guest Guide | Vila Salute",
+      "description": "Niš Fortress, Skull Tower, Mediana, Kazandžijsko sokače, Bubanj, Red Cross camp, Niška Banja, Sićevo Gorge, Nišville and the Film Festival.",
+      "h1": "Things to see <i>in Niš</i>",
+      "lead": "A short guide for our guests: places worth seeing during your stay. Check opening hours and ticket prices before you go.",
+      "check": "Opening hours and tickets: [PROVERITI]",
+      "places": [
+        [
+          "Niš Fortress",
+          "A fortress on the Nišava river, right in the city centre, built in the 18th century on the site of older fortifications. Today it is a park with walkways, remains of old buildings and a venue for summer concerts and festivals."
+        ],
+        [
+          "Skull Tower (Ćele kula)",
+          "A tower built in 1809 from the skulls of Serbian rebels who fell in the Battle of Čegar. One of the best-known monuments of Serbian history, now protected inside a chapel."
+        ],
+        [
+          "Mediana",
+          "The archaeological site of a late Roman imperial residence on the eastern edge of the city. Niš (Naissus) is the birthplace of Emperor Constantine the Great, after whom the airport is named."
+        ],
+        [
+          "Kazandžijsko sokače",
+          "An old craftsmen's street in the centre, once the street of coppersmiths. Today it is full of cafés and taverns and the easiest place for your first evening in Niš."
+        ],
+        [
+          "Bubanj Memorial Park",
+          "A memorial park dedicated to the victims of executions in the Second World War, known for its monument of three clenched fists. A quiet place for a walk."
+        ],
+        [
+          "Red Cross concentration camp",
+          "One of the few preserved Nazi camps in Europe, now a museum. Known for the mass escape of prisoners in 1942."
+        ],
+        [
+          "Niška Banja",
+          "A spa town east of the city with a park, thermal springs and promenades. Good for half a day out of town."
+        ],
+        [
+          "Sićevo Gorge",
+          "The gorge of the Nišava river between Niš and Bela Palanka, a nature park with viewpoints, trails and monasteries nearby. A trip by car."
+        ],
+        [
+          "Nišville and the Film Festival",
+          "Nišville is an international jazz festival held every summer at the Fortress. The Film Festival (Filmski susreti) celebrates acting in Serbian film and is one of the oldest film festivals in the country. Check this year's dates on the festival websites."
+        ]
+      ],
+      "closeH": "Where to stay after sightseeing",
+      "closeP": "Vila Salute has free parking, so you can leave the car and get around by taxi or city bus. For a couple we suggest the <a href='{lux}'>lux room with jacuzzi</a>, for a family the <a href='{porodicna}'>family room for five</a>."
+    },
+    "aerodrom": {
+      "title": "Hotel near Niš Airport – 3 km, Parking, 24/7 Reception",
+      "description": "Vila Salute is 3 km from Niš Constantine the Great Airport: 24/7 reception for late arrivals, free parking, rooms for a transit stop on Corridor 10.",
+      "h1": "A stay near <i>Niš Airport</i>",
+      "lead": "Three kilometres from Constantine the Great Airport, with a reception open 24 hours and free parking.",
+      "blocks": [
+        [
+          "Late flight? Reception is open all night.",
+          "The reception at Vila Salute works 24/7, so someone is there even if your flight is late. The airport is 3 km away."
+        ],
+        [
+          "On the road through Serbia",
+          "If you are driving Corridor 10 from Germany, Romania, Bulgaria, North Macedonia or Turkey, we are close to the motorway. A guest from Romania wrote: “Good for transit stay.”"
+        ],
+        [
+          "Parking for your car",
+          "Private parking is free for guests. <!-- POTVRDITI: space for vans or trailers --> For larger groups there is the family room with five beds."
+        ],
+        [
+          "Back on the road",
+          "Check-out is until 14:00, so there is no rush if you arrived late. <!-- POTVRDITI check-out --> We can store your luggage if you stay in the city after check-out."
+        ]
+      ],
+      "roomsH": "Which room for one night",
+      "roomsP": "For one or two colleagues: the <a href='{dvokrevetna}'>twin room</a> from €28. For three: the <a href='{trokrevetna}'>triple room</a>. For a family or a crew: the <a href='{porodicna}'>family room for five</a>. Tired from the road: the <a href='{lux}'>lux room with jacuzzi</a>."
+    },
+    "o-nama": {
+      "title": "About Us – Vila Salute Guest House in Niš",
+      "description": "Vila Salute is a guest house in Niš, Serbia, with 11 rooms and a 24/7 reception. Meet the house and your hosts.",
+      "h1": "About <i>Vila Salute</i>",
+      "lead": "A city guest house in Niš with eleven rooms and a reception open 24 hours.",
+      "blocks": [
+        [
+          "The house",
+          "Vila Salute is at Dimitrija Tucovića 153 in Niš. It has eleven rooms in five types, from a twin room to a lux room with jacuzzi, a paved courtyard with parasols and a bar. Year of opening and history of the house: [OD KLIJENTA]"
+        ],
+        [
+          "Your hosts",
+          "[OD KLIJENTA – who runs Vila Salute, since when, a few sentences in the first person and a photo of the hosts]"
+        ],
+        [
+          "What guests mention",
+          "In reviews on Booking.com guests most often mention the friendly staff, cleanliness and parking. Staff are rated 8.8 on Booking.com."
+        ]
+      ]
+    },
+    "kontakt": {
+      "title": "Contact – Phone, Viber, WhatsApp | Vila Salute Niš",
+      "description": "Call Vila Salute in Niš on +381 18 262 490 or +381 65 940 0200 (Viber, WhatsApp), email vilasalutelux@gmail.com or send an enquiry.",
+      "h1": "Contact",
+      "lead": "Reception is open 24/7. The quickest way is to call or message us on Viber or WhatsApp.",
+      "kTel": "Phone",
+      "kMob": "Mobile, Viber, WhatsApp",
+      "kMail": "Email",
+      "kAddr": "Address",
+      "formH": "Send an enquiry",
+      "fName": "Full name",
+      "fEmail": "Email",
+      "fPhone": "Phone (optional)",
+      "fMsg": "Message",
+      "fMsgHint": "Dates, number of guests, your question.",
+      "fConsent": "I agree that my details are used only to reply to my enquiry. More in the <a href='{privatnost}'>privacy policy</a>.",
+      "send": "Send enquiry",
+      "subject": "Enquiry from vilasalute.com"
+    },
+    "faq": {
+      "title": "FAQ – Parking, Check-in, Jacuzzi | Vila Salute Niš",
+      "description": "Answers to common questions about Vila Salute in Niš: parking, reception, check-out, jacuzzi, WiFi, card payments, languages and distance to the airport.",
+      "h1": "Frequently asked <i>questions</i>",
+      "lead": "If you cannot find an answer, call us: reception is open 24/7.",
+      "items": [
+        [
+          "Do you have parking?",
+          "Yes, free private parking for guests.",
+          true
+        ],
+        [
+          "Is the reception open at night?",
+          "Yes, reception is open 24 hours a day, every day. You can arrive after midnight.",
+          true
+        ],
+        [
+          "How far are you from the airport?",
+          "Niš Constantine the Great Airport is 3 km away.",
+          true
+        ],
+        [
+          "What are the check-in and check-out times?",
+          "Check-out is until 14:00. Check-in: [OD KLIJENTA]",
+          false
+        ],
+        [
+          "Which rooms have a jacuzzi?",
+          "All five lux rooms (numbers 7, 8, 9, 10 and 11) have a hydromassage bathtub in the room.",
+          true
+        ],
+        [
+          "Does every room have its own bathroom?",
+          "Yes, every room has a private bathroom with a shower, towels and free toiletries.",
+          true
+        ],
+        [
+          "Is there WiFi?",
+          "Yes, free fast WiFi. Guests rated it 8.8 on Booking.com.",
+          true
+        ],
+        [
+          "Can I pay by card?",
+          "Yes, by card on arrival. For online bookings you pay the deposit by card on the bank's secure page.",
+          true
+        ],
+        [
+          "What languages do the staff speak?",
+          "Serbian, English, Croatian and Macedonian.",
+          true
+        ],
+        [
+          "Can I leave my luggage?",
+          "Yes, we store luggage before check-in and after check-out.",
+          true
+        ],
+        [
+          "Is breakfast included?",
+          "[OD KLIJENTA]",
+          false
+        ],
+        [
+          "Are pets allowed?",
+          "[OD KLIJENTA]",
+          false
+        ],
+        [
+          "How do I cancel a booking?",
+          "Call us or send an email. Terms and deadlines are on the <a href='{otkazivanje}'>Cancellation and refunds</a> page.",
+          false
+        ]
+      ]
+    },
+    "uslovi": {
+      "title": "Terms of Purchase – Vila Salute, Niš",
+      "description": "Terms of online booking and payment at Vila Salute in Niš: merchant details, prices, card payment, currency conversion and card data protection.",
+      "h1": "Terms of purchase",
+      "lead": "The terms under which you book and pay for accommodation on vilasalute.com.",
+      "body": [
+        "<h2>Merchant details</h2>",
+        "<ul><li>Name: [OD KLIJENTA – full company or sole trader name]</li><li>Registered address: Dimitrija Tucovića 153, 18000 Niš, Serbia <!-- POTVRDITI --></li><li>Tax ID (PIB): [OD KLIJENTA]</li><li>Company number: [OD KLIJENTA]</li><li>Activity code: [OD KLIJENTA]</li><li>Phone: +381 18 262 490, +381 65 940 0200</li><li>Email: vilasalutelux@gmail.com</li><li>Web: https://vilasalute.com</li></ul>",
+        "<h2>The service</h2>",
+        "<p>On this website you book accommodation (overnight stays) at Vila Salute in Niš. The description, capacity, equipment and price of each room are shown on the room's page. A booking is confirmed when you receive a confirmation email with a booking reference.</p>",
+        "<h2>Prices</h2>",
+        "<p>Prices are per room per night. The final price for the chosen period is calculated on the server from the current price list and shown before payment. City tax: [OD KLIJENTA]. VAT status: [OD KLIJENTA].</p>",
+        "<h2>Payment methods</h2>",
+        "<p>For online bookings you pay a deposit of [OD KLIJENTA]% of the stay by card (Visa, Mastercard, Maestro, DinaCard). The rest is paid on arrival. You can also send an enquiry without payment; we will then contact you to confirm.</p>",
+        "<h2>Currency conversion</h2>",
+        "<p>All payments are made in the currency of the Republic of Serbia, the dinar (RSD). <!-- POTVRDITI SA BANKOM: RSD or EUR --> Prices in euros are for information and are converted at the middle exchange rate of the National Bank of Serbia on the day of payment. The amount charged to your card will be shown in your local currency, converted at the rate used by the card schemes, which we cannot know at the time of the transaction. As a result, there may be a small difference from the price shown on our website.</p>",
+        "<h2>Card data protection</h2>",
+        "<p>You enter card details only on the bank's secure page, never on our website. The data is transmitted encrypted (TLS) and processed by the bank in line with PCI DSS. Vila Salute never has access to your card number, expiry date or CVV. Payments are protected by 3D Secure (Visa Secure, Mastercard Identity Check).</p>",
+        "<h2>Cancellation and refunds</h2>",
+        "<p>Cancellation and refund terms are on the <a href='{otkazivanje}'>Cancellation and refunds</a> page. Refunds are always made to the card used for payment.</p>",
+        "<h2>Complaints</h2>",
+        "<p>You can file a complaint by email to vilasalutelux@gmail.com or at the reception. We reply within 8 days of receipt, in line with the Serbian Consumer Protection Act. <!-- POTVRDITI SA KLIJENTOM --></p>",
+        "<h2>Privacy</h2>",
+        "<p>We use personal data only to carry out your booking. More in the <a href='{privatnost}'>privacy policy</a>.</p>"
+      ]
+    },
+    "otkazivanje": {
+      "title": "Cancellation and Refunds – Vila Salute, Niš",
+      "description": "How to cancel a booking at Vila Salute in Niš, deadlines, refunds of the card deposit and what applies in case of no-show.",
+      "h1": "Cancellation <i>and refunds</i>",
+      "lead": "Rules for cancelling a booking and refunding the deposit.",
+      "body": [
+        "<h2>How to cancel</h2>",
+        "<p>Cancel your booking by email to vilasalutelux@gmail.com or by phone on +381 65 940 0200, quoting your booking reference. We confirm the cancellation by email.</p>",
+        "<h2>Deadlines</h2>",
+        "<ul><li>Free cancellation until: [OD KLIJENTA – e.g. number of days before arrival]</li><li>Later cancellation: [OD KLIJENTA – what part of the deposit is kept]</li><li>No-show without cancelling: [OD KLIJENTA]</li></ul>",
+        "<h2>Refunds</h2>",
+        "<p>If you are entitled to a refund, we return the money only to the card used for the deposit, through the bank. Refund period: [OD KLIJENTA – usually up to 14 days]. How quickly the money shows on your account depends on your card's issuing bank.</p>",
+        "<h2>Cancellation by us</h2>",
+        "<p>If for any reason we cannot provide the booked room, we refund the full amount paid or, with your consent, offer another room.</p>"
+      ]
+    },
+    "privatnost": {
+      "title": "Privacy Policy – Vila Salute, Niš",
+      "description": "What personal data Vila Salute collects for bookings and enquiries, why, how long it is kept and your rights under the Serbian Personal Data Protection Act.",
+      "h1": "Privacy <i>policy</i>",
+      "lead": "Short and clear: what data we collect, why, and what you can ask for.",
+      "body": [
+        "<h2>Data controller</h2>",
+        "<p>[OD KLIJENTA – company name], Dimitrija Tucovića 153, 18000 Niš, Serbia, Tax ID [OD KLIJENTA]. Contact for data questions: vilasalutelux@gmail.com.</p>",
+        "<h2>What we collect</h2>",
+        "<ul><li>When you book: first and last name, email, phone, number of guests, dates of stay and your note.</li><li>When you send an enquiry: name, email, phone (if given) and your message.</li><li>When you pay: transaction status, authorisation code and order number sent to us by the bank. We do not receive or store card details.</li></ul>",
+        "<h2>Why</h2>",
+        "<p>Only to carry out your booking, reply to your enquiry and meet legal obligations (such as guest registration). We do not sell data or use it for advertising.</p>",
+        "<h2>Who else sees the data</h2>",
+        "<ul><li>The bank / payment processor, for online payments.</li><li>Contact form messages are stored on the website server and delivered to us by email.</li><li>The website's hosting provider: [OD KLIJENTA].</li></ul>",
+        "<h2>How long</h2>",
+        "<p>Booking data is kept as long as the law requires for guest records and accounting; contact form messages until [OD KLIJENTA].</p>",
+        "<h2>Your rights</h2>",
+        "<p>Under the Serbian Personal Data Protection Act you can request access, correction or deletion of your data, restriction of processing, and lodge a complaint with the Commissioner for Information of Public Importance and Personal Data Protection. Send requests to vilasalutelux@gmail.com.</p>",
+        "<h2>Cookies</h2>",
+        "<p>See the <a href='{kolacici}'>Cookies</a> page.</p>"
+      ]
+    },
+    "kolacici": {
+      "title": "Cookies – Vila Salute, Niš",
+      "description": "The Vila Salute website uses only cookies necessary for booking. No analytics and no advertising cookies.",
+      "h1": "Cookies",
+      "lead": "The website uses only what is necessary for booking to work.",
+      "body": [
+        "<h2>Necessary cookies</h2>",
+        "<p>When booking we use one session cookie that protects the form from abuse (CSRF) and remembers your dates until you finish. It is deleted when you close the browser.</p>",
+        "<h2>Analytics and advertising</h2>",
+        "<p>We do not use analytics, social media pixels or advertising cookies.</p>",
+        "<h2>Map</h2>",
+        "<p>On the “Getting here” page the map is shown from OpenStreetMap. Your browser then loads map pieces from OpenStreetMap servers, which see your IP address, as with any image from another website. The map sets no cookies. The “Get directions” and “Open in Google Maps” buttons take you to Google, where Google’s own rules apply.</p>",
+        "<h2>The bank's page</h2>",
+        "<p>When you continue to payment, the bank's page uses its own cookies needed for secure payment.</p>"
+      ]
+    },
+    "uspeh": {
+      "title": "Payment successful – Vila Salute",
+      "description": "Confirmation of a successful deposit payment for a booking at Vila Salute in Niš.",
+      "h1": "Payment <i>successful</i>",
+      "lead": "Thank you! Your booking is confirmed. We have also sent the confirmation to your email.",
+      "rows": [
+        [
+          "Booking reference",
+          "ref"
+        ],
+        [
+          "Order number",
+          "oid"
+        ],
+        [
+          "Transaction status",
+          "status"
+        ],
+        [
+          "Authorisation code",
+          "auth"
+        ],
+        [
+          "Date and time",
+          "date"
+        ],
+        [
+          "Room",
+          "room"
+        ],
+        [
+          "Arrival – departure",
+          "dates"
+        ],
+        [
+          "Amount paid",
+          "amount"
+        ]
+      ],
+      "note": "Keep this page or the confirmation email. For changes call +381 65 940 0200.",
+      "loading": "Loading payment details…"
+    },
+    "neuspeh": {
+      "title": "Payment failed – Vila Salute",
+      "description": "The deposit payment for your Vila Salute booking did not go through. Your card has not been charged.",
+      "h1": "Payment <i>failed</i>",
+      "lead": "Your card has not been charged. We are holding the dates for a short while, so you can try again.",
+      "rows": [
+        [
+          "Order number",
+          "oid"
+        ],
+        [
+          "Transaction status",
+          "status"
+        ],
+        [
+          "Date and time",
+          "date"
+        ],
+        [
+          "Reason",
+          "reason"
+        ]
+      ],
+      "retry": "Try again",
+      "note": "Common reasons: a wrong 3D Secure code, insufficient funds or the card is not enabled for online payments. If the problem persists, call +381 65 940 0200.",
+      "loading": "Loading payment details…"
+    },
+    "404": {
+      "title": "Page not found – Vila Salute",
+      "description": "The page you are looking for does not exist on the Vila Salute website.",
+      "h1": "This page <i>does not exist</i>",
+      "lead": "The address may have changed. Here is where you can go next:"
+    },
+    "dzakuzi": {
+      "title": "Rooms with a Jacuzzi in Niš, Serbia – Lux Rooms | Vila Salute",
+      "description": "Five lux rooms with a Jacuzzi in the room, a king-size bed and a living area at Vila Salute in Niš. Free parking, 24/7 reception. From €50 a night.",
+      "h1": "Rooms with a <i>Jacuzzi</i> in Niš",
+      "lead": "Five lux rooms with a hydromassage bath in the room itself, a king-size bed and a living area with a sofa.",
+      "blocks": [
+        [
+          "The Jacuzzi is in your room",
+          "The hydromassage bath stands in the room, next to a bathroom with a shower. It is not in a shared area and you share it with no one."
+        ],
+        [
+          "Five rooms, each a little different",
+          "The lux rooms are numbers 7, 8, 9, 10 and 11. They differ in furniture and colours: blue velvet and green in one, cream tones and a wooden partition in another."
+        ],
+        [
+          "For two, even if you arrive late",
+          "A lux room is for two people. Reception is open 24 hours and parking is free, so you can arrive after midnight."
+        ],
+        [
+          "Price",
+          "Rooms 7, 8 and 10 from €50, rooms 9 and 11 from €60 a night. You see the exact amount for your dates in the booking calendar."
+        ]
+      ],
+      "roomsH": "Rooms with and without a Jacuzzi"
+    },
+    "porodice": {
+      "title": "Family Accommodation in Niš – Room for 5, Parking | Vila Salute",
+      "description": "A family room for five and triple rooms at Vila Salute in Niš: private bathroom, free parking, 24/7 reception. From €33 a night.",
+      "h1": "Accommodation <i>for families</i> in Niš",
+      "lead": "A family room with five beds and two triple rooms, all with a private bathroom. Parking is free and reception is open 24 hours.",
+      "blocks": [
+        [
+          "One room for the whole family",
+          "The family room (number 1) sleeps up to five. Some beds are bunk beds, as in the photos, which leaves room for luggage and a wardrobe."
+        ],
+        [
+          "For a family of three",
+          "The triple rooms (numbers 4 and 5) have a double and a single bed, a private bathroom with a shower, air conditioning and a TV."
+        ],
+        [
+          "The car stays with you",
+          "Private parking is free for guests. We keep your luggage before check-in and after check-out if you stay in town."
+        ],
+        [
+          "Children and baby cots",
+          "Children policy: [OD KLIJENTA]. Baby cot: [OD KLIJENTA]. If you need anything, write it in the note when you book."
+        ]
+      ],
+      "roomsH": "Rooms for families"
+    }
+  }
+}

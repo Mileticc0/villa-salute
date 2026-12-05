@@ -1,0 +1,853 @@
+{
+  "lang": "ro",
+  "htmlLang": "ro",
+  "ogLocale": "ro_RO",
+  "label": "RO",
+  "name": "Română",
+  "ui": {
+    "skip": "Salt la conținut",
+    "home": "Acasă",
+    "logoAria": "Vila Salute, pagina principală",
+    "menu": "Meniu",
+    "mainNav": "Meniu principal",
+    "book": "Rezervă",
+    "bookRoom": "Rezervă o cameră",
+    "bookThis": "Rezervă această cameră",
+    "call": "Sună",
+    "quick": "Acces rapid",
+    "seeRooms": "Vezi camerele",
+    "seeRoom": "Vezi camera",
+    "from": "de la",
+    "perNight": "pe noapte",
+    "guests1": "oaspete",
+    "guests2": "oaspeți",
+    "guests5": "oaspeți",
+    "room1": "cameră",
+    "roomN": "camere",
+    "no": "nr.",
+    "allRooms": "Toate camerele",
+    "gallery": "Galerie",
+    "close": "Închide",
+    "prev": "Înapoi",
+    "next": "Înainte",
+    "morePhotos": "fotografii",
+    "openPhoto": "Deschide fotografia",
+    "tickerAria": "Vila Salute pe scurt",
+    "tickerPause": "Oprește banda",
+    "tickerPlay": "Pornește banda",
+    "copy": "Copiază",
+    "copied": "Copiat",
+    "booking": "Recenzie pe Booking.com",
+    "oldSite": "de pe site-ul anterior",
+    "prevReview": "Recenzia anterioară",
+    "nextReview": "Recenzia următoare",
+    "allReviews": "Toate recenziile pe Booking.com",
+    "priceNote": "Prețuri orientative de pe site-ul anterior. Prețul exact pentru datele dvs. îl vedeți la rezervare.",
+    "footContact": "Contact",
+    "footPages": "Cazare",
+    "footMore": "Util",
+    "footPay": "Plata cu cardul. Datele cardului le introduceți doar pe pagina securizată a băncii.",
+    "footRights": "Vila Salute, Niš",
+    "reception": "Recepție 24/7",
+    "checkout": "Check-out până la 14:00",
+    "checkin": "Check-in de la",
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "errReq": "Acest câmp este obligatoriu.",
+    "errEmail": "Introduceți o adresă de e-mail validă.",
+    "formOk": "Vă mulțumim! Mesajul a fost trimis, vă vom contacta în curând.",
+    "formErr": "Mesajul nu a fost trimis. Încercați din nou sau sunați-ne.",
+    "desc": {
+      "living": "zona de zi",
+      "bed": "zona de dormit",
+      "jacuzzi": "jacuzzi",
+      "bath": "baie",
+      "tv": "peretele cu televizor",
+      "detail": "detaliu",
+      "room": "cameră",
+      "view": "vedere spre baie"
+    },
+    "altTpl": "{room} la Vila Salute, Niš – {desc}",
+    "cat": {
+      "sve": "Toate",
+      "sobe": "Camere",
+      "kupatila": "Băi",
+      "dvoriste": "Curte",
+      "objekat": "Casa"
+    },
+    "cal": {
+      "title": "Date libere",
+      "arrival": "Sosire",
+      "departure": "Plecare",
+      "nights1": "noapte",
+      "nights2": "nopți",
+      "nights5": "nopți",
+      "pick": "Alegeți data sosirii",
+      "pickOut": "Alegeți data plecării",
+      "free": "Liber",
+      "busy": "Ocupat",
+      "few": "Ultima cameră liberă",
+      "sel": "Șederea dvs.",
+      "prevM": "Luna anterioară",
+      "nextM": "Luna următoare",
+      "total": "Total",
+      "clear": "Șterge",
+      "demo": "DEMO",
+      "demoNote": "Până când calendarul este conectat la Booking.com, sunt afișate date de exemplu.",
+      "busyRange": "Pentru întreaga perioadă nu există nicio cameră liberă de acest tip. Alegeți alte date.",
+      "loading": "Se încarcă datele libere…",
+      "dows": [
+        "Lu",
+        "Ma",
+        "Mi",
+        "Jo",
+        "Vi",
+        "Sâ",
+        "Du"
+      ],
+      "months": [
+        "ianuarie",
+        "februarie",
+        "martie",
+        "aprilie",
+        "mai",
+        "iunie",
+        "iulie",
+        "august",
+        "septembrie",
+        "octombrie",
+        "noiembrie",
+        "decembrie"
+      ],
+      "free1": "cameră liberă",
+      "freeN": "camere libere"
+    },
+    "priceTpl": "de la {n} €",
+    "country": "Serbia",
+    "crumbsAria": "Fir de navigare",
+    "bookDates": "Rezervă aceste date",
+    "roomTitle": "{name} în Niš – Vila Salute",
+    "galleryFilter": "Filtrează fotografiile",
+    "langPick": "Limba"
+  },
+  "objAlt": {
+    "zgrada-spolja-1": "Vila Salute din Niš noaptea, inscripția de pe fațadă",
+    "zgrada-spolja-2": "Intrarea în Vila Salute din Niš seara",
+    "zgrada-spolja-3": "Vila Salute ziua, fațada și umbrela din curte",
+    "dvoriste-1": "Curte pavată cu verdeață la Vila Salute din Niš",
+    "recepcija-1": "Recepția Vila Salute cu espressor",
+    "ulaz-hodnik-1": "Holul de la intrare și scara la Vila Salute",
+    "stepeniste-1": "Casa scării la Vila Salute",
+    "detalj-orhideja-1": "Detaliu de la Vila Salute: o orhidee la fereastră",
+    "detalj-vrata-1": "Detaliu de la Vila Salute: ușa unei camere",
+    "hero-lux-dnevni": "Zona de zi a unei camere lux la Vila Salute din Niš"
+  },
+  "nav": [
+    [
+      "sobe",
+      "Camere"
+    ],
+    [
+      "cene",
+      "Prețuri"
+    ],
+    [
+      "sadrzaji",
+      "Facilități"
+    ],
+    [
+      "galerija",
+      "Galerie"
+    ],
+    [
+      "lokacija",
+      "Cum ajungeți"
+    ],
+    [
+      "kontakt",
+      "Contact"
+    ]
+  ],
+  "footNav": [
+    [
+      "sobe",
+      "Toate camerele"
+    ],
+    [
+      "cene",
+      "Prețuri și reguli"
+    ],
+    [
+      "aerodrom",
+      "Cazare lângă aeroportul Niš"
+    ],
+    [
+      "vodic",
+      "Ce să vedeți în Niš"
+    ],
+    [
+      "galerija",
+      "Galerie"
+    ]
+  ],
+  "footMore": [
+    [
+      "o-nama",
+      "Despre noi"
+    ],
+    [
+      "faq",
+      "Întrebări frecvente"
+    ],
+    [
+      "lokacija",
+      "Cum ajungeți"
+    ],
+    [
+      "rezervacija",
+      "Rezervare"
+    ]
+  ],
+  "legalNav": [
+    [
+      "uslovi",
+      "Condiții de cumpărare"
+    ],
+    [
+      "otkazivanje",
+      "Anulare și rambursare"
+    ],
+    [
+      "privatnost",
+      "Confidențialitate"
+    ],
+    [
+      "kolacici",
+      "Cookie-uri"
+    ]
+  ],
+  "facts": [
+    "Parcare privată gratuită",
+    "Recepție 24/7",
+    "Aeroportul la 3 km",
+    "Jacuzzi în camerele lux",
+    "Wi-Fi rapid",
+    "Aer condiționat în fiecare cameră",
+    "Curte cu umbrele"
+  ],
+  "rooms": {
+    "lux": {
+      "name": "Cameră lux cu jacuzzi",
+      "short": "Cameră lux",
+      "beds": "Pat king-size și zonă de zi",
+      "special": "Jacuzzi în cameră",
+      "teaser": "Cinci camere cu jacuzzi, pat king-size și zonă de zi separată.",
+      "h1": "Camere lux <i>cu jacuzzi</i> în Niš",
+      "lead": "Jacuzzi în cameră, pat king-size și o zonă de zi cu canapea. Cinci astfel de camere, fiecare amenajată puțin diferit.",
+      "body": [
+        "În camera lux, zona de dormit are un pat king-size, iar zona de zi o canapea și o masă. Cada cu hidromasaj (jacuzzi) se află chiar în cameră, lângă o baie cu duș.",
+        "Există cinci camere lux (numerele 7, 8, 9, 10 și 11). Diferă prin mobilier și culori: catifea albastră și verde într-una, tonuri crem și un perete despărțitor din lemn în alta. Toate se văd în fotografiile de mai jos."
+      ],
+      "priceNote": "Camerele 7, 8 și 10 de la 50 €, camerele 9 și 11 de la 60 € pe noapte."
+    },
+    "romanticna": {
+      "name": "Cameră dublă romantică",
+      "short": "Cameră romantică",
+      "beds": "Pat queen-size",
+      "special": "Balcon",
+      "teaser": "O cameră pentru doi cu pat queen-size și balcon.",
+      "h1": "Cameră romantică <i>cu balcon</i>",
+      "lead": "O cameră pentru doi cu pat queen-size, tapet cu flori și balcon.",
+      "body": [
+        "Există o singură cameră romantică (numărul 6). Are pat queen-size, balcon și baie proprie, amenajată în tonuri mai calde, cu tapet cu flori.",
+        "O alegere bună pentru cuplurile care vor ceva mai frumos decât o cameră dublă standard și nu au nevoie de jacuzzi."
+      ]
+    },
+    "porodicna": {
+      "name": "Cameră de familie",
+      "short": "Cameră de familie",
+      "beds": "Cinci paturi",
+      "special": "Baie proprie",
+      "teaser": "Cinci paturi într-o cameră, pentru o familie sau un grup aflat la drum.",
+      "h1": "Cameră de familie <i>pentru cinci</i>",
+      "lead": "Cinci paturi într-o cameră și baie proprie. Pentru o familie, prieteni sau o echipă de lucru aflată la drum.",
+      "body": [
+        "Camera de familie (numărul 1) găzduiește până la cinci persoane. Unele paturi sunt supraetajate, ca în fotografii, astfel rămâne loc pentru bagaje și un dulap.",
+        "Camera are baie proprie cu duș, aer condiționat și televizor. Parcarea este gratuită, practic dacă călătoriți cu multe bagaje."
+      ]
+    },
+    "trokrevetna": {
+      "name": "Cameră triplă",
+      "short": "Cameră triplă",
+      "beds": "Pat dublu și pat single",
+      "special": "Baie proprie",
+      "teaser": "Un pat dublu și unul single, pentru trei persoane.",
+      "h1": "Cameră triplă <i>în Niš</i>",
+      "lead": "Pat dublu și pat single, baie proprie și aer condiționat. Pentru trei persoane sau pentru doi care vor mai mult spațiu.",
+      "body": [
+        "Există două camere triple (numerele 4 și 5). Fiecare are un pat dublu și unul single, baie proprie cu duș, aer condiționat și televizor.",
+        "Camerele diferă prin culoarea pereților; ambele se văd în fotografiile de mai jos."
+      ]
+    },
+    "dvokrevetna": {
+      "name": "Cameră twin",
+      "short": "Cameră twin",
+      "beds": "Două paturi single",
+      "special": "Baie proprie",
+      "teaser": "Două paturi single, pentru colegi în delegație sau prieteni.",
+      "h1": "Cameră <i>cu două paturi single</i>",
+      "lead": "Două paturi single, un birou și baie proprie. Cea mai accesibilă cameră de la Vila Salute.",
+      "body": [
+        "Există două camere twin, numerele 2 și 3. Fiecare are două paturi single, birou, televizor, aer condiționat și baie proprie cu duș.",
+        "Potrivite pentru colegi în delegație și prieteni care nu vor să împartă patul."
+      ]
+    }
+  },
+  "roomFeatures": [
+    "Baie proprie cu duș",
+    "Articole de toaletă gratuite",
+    "Aer condiționat",
+    "Televizor cu ecran plat",
+    "Wi-Fi rapid gratuit",
+    "Fierbător pentru cafea și ceai",
+    "Seif",
+    "Birou",
+    "Lenjerie și prosoape",
+    "Camere pentru nefumători"
+  ],
+  "roomFacts": {
+    "guests": "Oaspeți",
+    "beds": "Paturi",
+    "special": "Particularitate",
+    "units": "Camere de acest tip",
+    "size": "Suprafață",
+    "price": "Preț"
+  },
+  "roomHeads": {
+    "about": "Despre cameră",
+    "equip": "În cameră",
+    "facts": "Pe scurt",
+    "cal": "Date libere pentru această cameră",
+    "other": "Alte camere",
+    "gallery": "Fotografii ale camerei"
+  },
+  "reviews": [
+    [
+      "Jovanović",
+      "Serbia",
+      "Boravak je bio apsolutno savršen! Hotel je izuzetno čist, sobe su prostrane, moderno uređene i veoma udobne. Osoblje je neverovatno ljubazno, profesionalno i uvek spremno da pomogne sa osmehom. Lokacija je odlična i dobro povezana sa centrom.",
+      "sr"
+    ],
+    [
+      "Djulejic",
+      "Italia",
+      "Ljubazno osoblje, udoban smeštaj, lepa popločana bašta sa suncobranima, dobar enterijer, pristup objektu, parking-mesto.",
+      "sr"
+    ],
+    [
+      "Vieira",
+      "Portugalia",
+      "Perfect! People are very nice and kind, the room is very clean and comfortable. Thank you so much!",
+      "en"
+    ],
+    [
+      "Brigitta",
+      "România",
+      "Clean, 24h front desk, private parking. Good for transit stay.",
+      "en"
+    ],
+    [
+      "Oliver",
+      "Serbia",
+      "Domaćin vrh, svaka čast. Sve pohvale, uredno, čisto.",
+      "sr"
+    ],
+    [
+      "Milan",
+      "Serbia",
+      "Profesionalan odnos osoblja, potpuno transparentno i super komunikacija.",
+      "sr"
+    ],
+    [
+      "Milos",
+      "Serbia",
+      "Sve mi se dopalo, sve preporuke za hotel i za vlasnika.",
+      "sr"
+    ]
+  ],
+  "oldReviews": [
+    [
+      "Goran",
+      "Serbia",
+      "A lăudat personalul amabil, curățenia și primirea călduroasă."
+    ],
+    [
+      "Andrzej",
+      "Polonia",
+      "A evidențiat serviciile, accesul ușor și camerele curate."
+    ],
+    [
+      "Tatiana",
+      "Bulgaria",
+      "A menționat recepția non-stop, parcarea, camerele spațioase și moderne și Wi-Fi-ul bun."
+    ]
+  ],
+  "pages": {
+    "index": {
+      "title": "Pensiune în Niš, Serbia cu parcare – Vila Salute",
+      "description": "Pensiunea Vila Salute din Niš: 11 camere, camere lux cu jacuzzi, parcare gratuită, recepție 24/7, la 3 km de aeroportul Niš. Rezervați direct.",
+      "h1a": "Camere în Niš,",
+      "h1b": "unele cu jacuzzi",
+      "lead": "Unsprezece camere, de la camera twin la camera lux cu jacuzzi. Parcare gratuită, recepție 24/7 și aeroportul la 3 km.",
+      "roomsH": "Cinci tipuri de camere",
+      "roomsP": "Fiecare cu baie proprie, aer condiționat, televizor și fierbător pentru cafea și ceai. Prețuri pe noapte.",
+      "whyH": "Casa pe scurt",
+      "why": [
+        "Parcare privată gratuită",
+        "Recepție 24/7, chiar dacă ajungeți la miezul nopții",
+        "Aeroportul Niš Constantin cel Mare la 3&nbsp;km",
+        "<em>Jacuzzi</em> în fiecare cameră lux",
+        "Aer condiționat, Wi-Fi rapid și espressor în fiecare cameră"
+      ],
+      "whyLink": "Toate facilitățile și serviciile",
+      "houseH": "Casa, curtea și&nbsp;băile",
+      "houseLink": "Toată galeria",
+      "revH": "Ce spun oaspeții",
+      "revP": "Recenzii reale, citate cuvânt cu cuvânt de pe Booking.com (unele în sârbă sau engleză). Glisați cardul sau folosiți săgețile.",
+      "locH": "Dimitrija Tucovića 153, Niš",
+      "locP": "Aproape de autostradă și de aeroportul Constantin cel Mare, cu o stație de autobuz urban în fața casei. Pentru o oprire pe drum și pentru un weekend în oraș.",
+      "locLink": "Cum ajungeți",
+      "closeA": "Pe curând",
+      "closeB": "în Niš."
+    },
+    "sobe": {
+      "title": "Camere în Niš – jacuzzi, familie, twin | Vila Salute",
+      "description": "Cinci tipuri de camere la Vila Salute din Niš: lux cu jacuzzi, romantică, de familie pentru 5, triplă și twin. De la 28 € pe noapte.",
+      "h1": "Camere <i>la Vila Salute</i>",
+      "lead": "Unsprezece camere de cinci tipuri. Toate au baie proprie, aer condiționat, televizor, Wi-Fi rapid și fierbător pentru cafea și ceai.",
+      "compare": "Fiecare cameră are aceeași dotare de bază",
+      "compareP": "Diferența constă în mărime, paturi și dacă camera are jacuzzi sau balcon."
+    },
+    "rezervacija": {
+      "title": "Rezervați o cameră în Niš – Vila Salute | Rezervare directă",
+      "description": "Alegeți camera și datele în calendar, vedeți prețul total și rezervați direct la Vila Salute din Niš: avans cu cardul sau cerere fără plată.",
+      "h1": "Rezervare",
+      "lead": "Alegeți camera și datele. Calculăm prețul imediat; confirmați cu un avans cu cardul sau trimiteți o cerere fără plată.",
+      "s1": "Camera",
+      "s2": "Datele",
+      "s3": "Datele dvs.",
+      "s4": "Cum confirmați",
+      "fName": "Prenume",
+      "fSurname": "Nume",
+      "fEmail": "E-mail",
+      "fPhone": "Telefon",
+      "fPhoneHint": "Cu prefixul țării, de ex. +40 …",
+      "fGuests": "Număr de oaspeți",
+      "fNote": "Observații",
+      "fNoteHint": "Ora sosirii, pătuț pentru bebeluș, orice trebuie să știm.",
+      "payTitle": "Avans cu cardul",
+      "payText": "Plătiți acum {pct}% pe pagina securizată a băncii. Restul la sosire.",
+      "inqTitle": "Trimiteți o cerere fără plată",
+      "inqText": "Verificăm disponibilitatea și vă contactăm prin e-mail sau telefon.",
+      "terms": "Am citit și accept <a href='{uslovi}'>condițiile de cumpărare</a> și <a href='{otkazivanje}'>condițiile de anulare</a> (în engleză).",
+      "submitPay": "Spre plată",
+      "submitInq": "Trimite cererea",
+      "sumTitle": "Rezervarea dvs.",
+      "sumRoom": "Camera",
+      "sumIn": "Sosire",
+      "sumOut": "Plecare",
+      "sumNights": "Nopți",
+      "sumPrice": "Preț pe noapte",
+      "sumTotal": "Total",
+      "sumDeposit": "Avans acum",
+      "sumEmpty": "Alegeți camera și datele.",
+      "secure": "Nu introduceți niciodată datele cardului pe site-ul nostru: plata se face pe pagina securizată a băncii (3D Secure).",
+      "convNote": "Suma finală este calculată de server după lista de prețuri actuală, nu de browserul dvs.",
+      "errDates": "Alegeți data sosirii și a plecării.",
+      "errRoom": "Alegeți o cameră.",
+      "errTerms": "Confirmați că ați citit condițiile.",
+      "sending": "Se trimite…",
+      "inqOk": "Cererea a fost trimisă. Referință: {ref}. Vă contactăm în curând.",
+      "apiDown": "Sistemul de rezervări nu este disponibil momentan. Sunați la +381 65 940 0200 sau scrieți la vilasalutelux@gmail.com."
+    },
+    "cene": {
+      "title": "Prețurile camerelor în Niš și reguli | Vila Salute",
+      "description": "Prețurile camerelor la Vila Salute pe noapte, check-in și check-out, copii, animale de companie, avans, anulare și metode de plată.",
+      "h1": "Prețuri <i>și reguli</i>",
+      "lead": "Prețurile sunt pe cameră pe noapte, nu de persoană. Suma exactă pentru datele dvs. o vedeți în calendarul de rezervări.",
+      "thRoom": "Camera",
+      "thGuests": "Oaspeți",
+      "thBeds": "Paturi",
+      "thPrice": "Pe noapte",
+      "termsH": "Regulile șederii",
+      "terms": [
+        [
+          "Check-in",
+          "De la [OD KLIJENTA]"
+        ],
+        [
+          "Check-out",
+          "Până la 14:00 <!-- POTVRDITI SA KLIJENTOM -->"
+        ],
+        [
+          "Copii",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Animale de companie",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Avans",
+          "Rezervările online necesită un avans de [OD KLIJENTA – predlog 30%] din valoarea șederii, restul se plătește la sosire."
+        ],
+        [
+          "Anulare",
+          "[OD KLIJENTA] Detalii pe pagina <a href='{otkazivanje}'>Anulare și rambursare</a> (în engleză)."
+        ],
+        [
+          "Plata la sosire",
+          "Cu cardul. Numerar: [OD KLIJENTA]"
+        ],
+        [
+          "Plata online",
+          "Visa, Mastercard, Maestro și DinaCard, pe pagina securizată a băncii."
+        ],
+        [
+          "Taxa de turism",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Moneda",
+          "Prețurile sunt afișate în euro. Plata se încasează în: [OD KLIJENTA – RSD ili EUR]. Nota despre conversia valutară în <a href='{uslovi}'>condițiile de cumpărare</a> (în engleză)."
+        ]
+      ]
+    },
+    "sadrzaji": {
+      "title": "Facilități – parcare, recepție 24/7, Wi-Fi | Vila Salute Niš",
+      "description": "Parcare privată gratuită, recepție 24/7, Wi-Fi rapid, bar, curte cu umbrele, păstrarea bagajelor și excursii la Vila Salute din Niš.",
+      "h1": "Facilități <i>și servicii</i>",
+      "lead": "Totul este inclus în prețul camerei, dacă nu este precizat altfel.",
+      "groups": [
+        [
+          "Sosire și parcare",
+          [
+            [
+              "Parcare privată gratuită",
+              "Pentru oaspeții Vila Salute. <!-- POTVRDITI: broj mesta --> "
+            ],
+            [
+              "Recepție 24/7",
+              "Puteți ajunge noaptea târziu sau dimineața devreme."
+            ],
+            [
+              "Păstrarea bagajelor",
+              "Dacă ajungeți înainte de check-in sau plecați mai departe după check-out."
+            ],
+            [
+              "Transfer de la aeroport",
+              "[OD KLIJENTA]"
+            ]
+          ]
+        ],
+        [
+          "În cameră",
+          [
+            [
+              "Baie proprie",
+              "Duș, articole de toaletă gratuite, prosoape."
+            ],
+            [
+              "Aer condiționat și televizor",
+              "Aer condiționat și televizor cu ecran plat în fiecare cameră."
+            ],
+            [
+              "Wi-Fi rapid",
+              "Gratuit; oaspeții de pe Booking.com l-au notat cu 8,8."
+            ],
+            [
+              "Cafea și ceai",
+              "Fierbător pentru cafea și ceai în fiecare cameră."
+            ],
+            [
+              "Seif și birou",
+              "În camere."
+            ],
+            [
+              "Jacuzzi",
+              "Cadă cu hidromasaj în toate cele cinci camere lux."
+            ]
+          ]
+        ],
+        [
+          "Spații comune",
+          [
+            [
+              "Bar",
+              "Pentru o băutură și o discuție. <!-- POTVRDITI: radno vreme bara --> "
+            ],
+            [
+              "Curte și terasă",
+              "O curte pavată cu verdeață și umbrele."
+            ],
+            [
+              "Salon comun",
+              "Pentru o pauză între planuri."
+            ]
+          ]
+        ],
+        [
+          "Altele",
+          [
+            [
+              "Excursii",
+              "Vă ajutăm să organizați excursii în Niš și împrejurimi."
+            ],
+            [
+              "Plata cu cardul",
+              "La sosire, precum și online ca avans la rezervare."
+            ],
+            [
+              "Limbi",
+              "Personalul vorbește sârbă, engleză, croată și macedoneană."
+            ],
+            [
+              "Camere pentru nefumători",
+              "Fumatul în camere nu este permis."
+            ]
+          ]
+        ]
+      ]
+    },
+    "galerija": {
+      "title": "Galerie – camere, băi și curte | Vila Salute Niš",
+      "description": "Fotografii de la Vila Salute din Niš: camere lux cu jacuzzi, camera de familie, triplă și twin, băile, curtea și casa.",
+      "h1": "Galerie",
+      "lead": "Toate fotografiile sunt de la Vila Salute. Faceți clic pe o fotografie pentru a o vedea pe tot ecranul."
+    },
+    "lokacija": {
+      "title": "Cum ajungeți – Dimitrija Tucovića 153, Niš | Vila Salute",
+      "description": "Vila Salute se află pe Dimitrija Tucovića 153 în Niš, la 3 km de aeroportul Constantin cel Mare și aproape de autostradă. Hartă și indicații.",
+      "h1": "Cum <i>ne găsiți</i>",
+      "lead": "Dimitrija Tucovića 153, 18000 Niš, Serbia. Aproape de autostradă, la 3 km de aeroport, cu o stație de autobuz urban în fața casei.",
+      "openMaps": "Deschide în Google Maps",
+      "ways": [
+        [
+          "De pe autostradă",
+          "Oaspeții ne spun că suntem aproape de autostradă; asta face Vila Salute practică pentru o noapte în tranzit prin Serbia. Ieșirea exactă: [OD KLIJENTA]. Introduceți în navigație: Dimitrija Tucovića 153, Niš."
+        ],
+        [
+          "De la aeroportul Constantin cel Mare",
+          "Aeroportul este la 3 km. Cel mai repede ajungeți cu taxiul. Transfer de la aeroport: [OD KLIJENTA]."
+        ],
+        [
+          "Din centrul orașului",
+          "[OD KLIJENTA – razdaljina i preporučen put do centra]"
+        ],
+        [
+          "Cu autobuzul urban",
+          "În fața casei este o stație de autobuz urban. Linii: [OD KLIJENTA]."
+        ],
+        [
+          "Parcare",
+          "Parcare privată gratuită pentru oaspeți."
+        ]
+      ],
+      "mapAria": "Harta împrejurimilor Vila Salute. Trageți pentru a muta harta.",
+      "zoomIn": "Mărește",
+      "zoomOut": "Micșorează",
+      "recenter": "Înapoi la Vila Salute",
+      "directions": "Indicații de drum",
+      "pins": {
+        "airport": "Aeroportul Constantin cel Mare",
+        "centre": "Piața Regele Milan",
+        "fortress": "Cetatea Niš"
+      }
+    },
+    "vodic": {
+      "title": "Ce să vedeți în Niš, Serbia – ghid | Vila Salute",
+      "description": "Cetatea Niš, Turnul craniilor, Mediana, Kazandžijsko sokače, Bubanj, lagărul Crucea Roșie, Niška Banja, defileul Sićevo, Nišville și festivalul de film.",
+      "h1": "Ce să vedeți <i>în Niš</i>",
+      "lead": "Un scurt ghid pentru oaspeții noștri: locuri care merită văzute în timpul șederii. Verificați programul și prețul biletelor înainte de vizită.",
+      "check": "Program și intrare: [PROVERITI]",
+      "places": [
+        [
+          "Cetatea Niš",
+          "O cetate pe râul Nišava, chiar în centrul orașului, construită în secolul al XVIII-lea pe locul unor fortificații mai vechi. Astăzi este un parc cu alei, ruine ale unor clădiri vechi și scenă pentru concerte și festivaluri de vară."
+        ],
+        [
+          "Turnul craniilor (Ćele kula)",
+          "Un turn construit în 1809 din craniile insurgenților sârbi căzuți în bătălia de la Čegar. Unul dintre cele mai cunoscute monumente ale istoriei sârbe, astăzi protejat într-o capelă."
+        ],
+        [
+          "Mediana",
+          "Situl arheologic al unei reședințe imperiale romane târzii, la marginea de est a orașului. Niš (Naissus) este locul de naștere al împăratului Constantin cel Mare, după care este numit și aeroportul."
+        ],
+        [
+          "Kazandžijsko sokače",
+          "O veche ulicioară a meșteșugarilor din centru, cândva ulița căldărarilor. Astăzi este plină de cafenele și localuri și este cel mai simplu loc pentru prima seară în Niš."
+        ],
+        [
+          "Parcul memorial Bubanj",
+          "Un parc memorial dedicat victimelor execuțiilor din Al Doilea Război Mondial, cunoscut pentru monumentul cu trei pumni strânși. Un loc liniștit pentru o plimbare."
+        ],
+        [
+          "Lagărul Crucea Roșie",
+          "Unul dintre puținele lagăre naziste păstrate în Europa, astăzi muzeu. Cunoscut pentru evadarea în masă a deținuților din 1942."
+        ],
+        [
+          "Niška Banja",
+          "O stațiune balneară la est de oraș, cu parc, izvoare termale și promenade. Bună pentru o jumătate de zi în afara orașului."
+        ],
+        [
+          "Defileul Sićevo",
+          "Defileul râului Nišava între Niš și Bela Palanka, parc natural cu puncte de belvedere, trasee de drumeție și mănăstiri în apropiere. O excursie cu mașina."
+        ],
+        [
+          "Nišville și festivalul de film",
+          "Nišville este un festival internațional de jazz care are loc în fiecare vară pe cetate. Festivalul de film (Filmski susreti) premiază actoria din filmul sârbesc și este printre cele mai vechi festivaluri de film din țară. Datele din acest an le găsiți pe site-urile festivalurilor."
+        ]
+      ],
+      "closeH": "Unde să înnoptați după plimbare",
+      "closeP": "Vila Salute are parcare gratuită, așa că puteți lăsa mașina și să vă deplasați cu taxiul sau autobuzul urban. Pentru cupluri recomandăm <a href='{lux}'>camera lux cu jacuzzi</a>, pentru familii <a href='{porodicna}'>camera de familie pentru cinci</a>."
+    },
+    "aerodrom": {
+      "title": "Cazare lângă aeroportul Niš – 3 km, parcare, recepție 24/7",
+      "description": "Vila Salute este la 3 km de aeroportul Niš Constantin cel Mare: recepție 24/7 pentru sosiri târzii, parcare gratuită, camere pentru o oprire pe Coridorul 10.",
+      "h1": "Cazare lângă <i>aeroportul Niš</i>",
+      "lead": "La trei kilometri de aeroportul Constantin cel Mare, cu recepție non-stop și parcare gratuită.",
+      "blocks": [
+        [
+          "Zbor târziu? Recepția e deschisă toată noaptea.",
+          "Recepția Vila Salute funcționează non-stop, chiar dacă zborul are întârziere. Aeroportul este la 3 km."
+        ],
+        [
+          "În tranzit prin Serbia",
+          "Dacă mergeți pe Coridorul 10 din Germania, România, Bulgaria, Macedonia de Nord sau Turcia: suntem aproape de autostradă. Un oaspete din România a scris: „Good for transit stay.”"
+        ],
+        [
+          "Parcare pentru mașină",
+          "Parcarea privată este gratuită pentru oaspeți. <!-- POTVRDITI: mesto za kombije/prikolice --> Pentru grupuri mai mari există camera de familie cu cinci paturi."
+        ],
+        [
+          "Înapoi la drum",
+          "Check-out-ul este până la 14:00, deci nu trebuie să vă grăbiți dacă ați ajuns târziu. <!-- POTVRDITI odjavu --> Vă păstrăm bagajele dacă rămâneți în oraș după check-out."
+        ]
+      ],
+      "roomsH": "Ce cameră pentru o noapte",
+      "roomsP": "Pentru unul sau doi colegi: <a href='{dvokrevetna}'>camera twin</a> de la 28 €. Pentru trei: <a href='{trokrevetna}'>camera triplă</a>. Pentru o familie sau o echipă: <a href='{porodicna}'>camera de familie pentru cinci</a>. Obosiți de drum: <a href='{lux}'>camera lux cu jacuzzi</a>."
+    },
+    "o-nama": {
+      "title": "Despre noi – pensiunea Vila Salute din Niš",
+      "description": "Vila Salute este o pensiune în Niš, Serbia, cu 11 camere și recepție non-stop. Cunoașteți casa și gazdele.",
+      "h1": "Despre <i>Vila Salute</i>",
+      "lead": "O pensiune urbană în Niš cu unsprezece camere și o recepție deschisă non-stop.",
+      "blocks": [
+        [
+          "Casa",
+          "Vila Salute se află pe Dimitrija Tucovića 153 în Niš. Are unsprezece camere de cinci tipuri, de la camera twin la camera lux cu jacuzzi, o curte pavată cu umbrele și un bar. Anul deschiderii și istoria casei: [OD KLIJENTA]"
+        ],
+        [
+          "Gazdele dvs.",
+          "[OD KLIJENTA – ko vodi Vilu Salute, od kada, nekoliko rečenica u prvom licu i fotografija domaćina]"
+        ],
+        [
+          "Ce menționează oaspeții",
+          "În recenziile de pe Booking.com, oaspeții menționează cel mai des personalul amabil, curățenia și parcarea. Personalul are nota 8,8 pe Booking.com."
+        ]
+      ]
+    },
+    "kontakt": {
+      "title": "Contact – telefon, Viber, WhatsApp | Vila Salute Niš",
+      "description": "Sunați la Vila Salute din Niš la +381 18 262 490 sau +381 65 940 0200 (Viber, WhatsApp), scrieți la vilasalutelux@gmail.com sau trimiteți o cerere.",
+      "h1": "Contact",
+      "lead": "Recepția funcționează non-stop. Cel mai repede ne găsiți la telefon sau pe Viber și WhatsApp.",
+      "kTel": "Telefon",
+      "kMob": "Mobil, Viber, WhatsApp",
+      "kMail": "E-mail",
+      "kAddr": "Adresă",
+      "formH": "Trimiteți o cerere",
+      "fName": "Nume și prenume",
+      "fEmail": "E-mail",
+      "fPhone": "Telefon (opțional)",
+      "fMsg": "Mesaj",
+      "fMsgHint": "Datele, numărul de oaspeți, întrebarea dvs.",
+      "fConsent": "Sunt de acord ca datele mele să fie folosite doar pentru a răspunde cererii. Mai multe în <a href='{privatnost}'>politica de confidențialitate</a> (în engleză).",
+      "send": "Trimite cererea",
+      "subject": "Cerere de pe vilasalute.com"
+    },
+    "faq": {
+      "title": "Întrebări frecvente – parcare, jacuzzi | Vila Salute Niš",
+      "description": "Răspunsuri la întrebări frecvente despre Vila Salute din Niš: parcare, recepție, check-out, jacuzzi, Wi-Fi, plata cu cardul, limbi și distanța până la aeroport.",
+      "h1": "Întrebări <i>frecvente</i>",
+      "lead": "Dacă nu găsiți răspunsul, sunați-ne: recepția funcționează non-stop.",
+      "items": [
+        [
+          "Aveți parcare?",
+          "Da, parcare privată gratuită pentru oaspeți.",
+          true
+        ],
+        [
+          "Recepția funcționează noaptea?",
+          "Da, recepția funcționează 24 de ore pe zi, în fiecare zi. Puteți ajunge și după miezul nopții.",
+          true
+        ],
+        [
+          "Cât de departe este aeroportul?",
+          "Aeroportul Niš Constantin cel Mare este la 3 km.",
+          true
+        ],
+        [
+          "Când sunt check-in-ul și check-out-ul?",
+          "Check-out până la 14:00. Check-in: [OD KLIJENTA]",
+          false
+        ],
+        [
+          "Ce camere au jacuzzi?",
+          "Toate cele cinci camere lux (numerele 7, 8, 9, 10 și 11) au cadă cu hidromasaj în cameră.",
+          true
+        ],
+        [
+          "Fiecare cameră are baie proprie?",
+          "Da, fiecare cameră are baie proprie cu duș, prosoape și articole de toaletă gratuite.",
+          true
+        ],
+        [
+          "Există Wi-Fi?",
+          "Da, Wi-Fi rapid gratuit. Oaspeții de pe Booking.com l-au notat cu 8,8.",
+          true
+        ],
+        [
+          "Pot plăti cu cardul?",
+          "Da, cu cardul la sosire. La rezervarea online plătiți avansul cu cardul pe pagina securizată a băncii.",
+          true
+        ],
+        [
+          "Ce limbi vorbește personalul?",
+          "Sârbă, engleză, croată și macedoneană.",
+          true
+        ],
+        [
+          "Îmi pot lăsa bagajele?",
+          "Da, păstrăm bagajele înainte de check-in și după check-out.",
+          true
+        ],
+        [
+          "Micul dejun este inclus?",
+          "[OD KLIJENTA]",
+          false
+        ],
+        [
+          "Sunt permise animalele de companie?",
+          "[OD KLIJENTA]",
+          false
+        ],
+        [
+          "Cum anulez o rezervare?",
+          "Sunați-ne sau scrieți un e-mail. Condițiile și termenele sunt pe pagina <a href='{otkazivanje}'>Anulare și rambursare</a> (în engleză).",
+          false
+        ]
+      ]
+    }
+  }
+}

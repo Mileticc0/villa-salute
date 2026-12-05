@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /placanje-uspesno.html
+Disallow: /placanje-neuspesno.html
+Disallow: /en/payment-success.html
+Disallow: /en/payment-failed.html
+
+Sitemap: https://vilasalute.com/sitemap.xml

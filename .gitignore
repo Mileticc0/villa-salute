@@ -1,0 +1,13 @@
+api/config.php
+api/data/*
+!api/data/.htaccess
+!api/data/.gitignore
+slike_original/
+
+# lokalno, ne ide na GitHub
+screenshots/
+.claude/
+.impeccable/
+__pycache__/
+*.pyc
+.taste-skill/

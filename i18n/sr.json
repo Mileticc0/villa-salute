@@ -1,0 +1,1054 @@
+{
+  "lang": "sr",
+  "htmlLang": "sr-Latn",
+  "ogLocale": "sr_RS",
+  "label": "SR",
+  "name": "Srpski",
+  "ui": {
+    "skip": "Preskoči na sadržaj",
+    "home": "Početna",
+    "logoAria": "Vila Salute, početna",
+    "menu": "Meni",
+    "mainNav": "Glavni meni",
+    "book": "Rezerviši",
+    "bookRoom": "Rezerviši sobu",
+    "bookThis": "Rezerviši ovu sobu",
+    "call": "Pozovi",
+    "quick": "Brze akcije",
+    "seeRooms": "Pogledaj sobe",
+    "seeRoom": "Pogledaj sobu",
+    "from": "od",
+    "perNight": "po noćenju",
+    "guests1": "osoba",
+    "guests2": "osobe",
+    "guests5": "osoba",
+    "room1": "Soba",
+    "roomN": "Sobe",
+    "no": "br.",
+    "allRooms": "Sve sobe",
+    "gallery": "Galerija",
+    "close": "Zatvori",
+    "prev": "Prethodna",
+    "next": "Sledeća",
+    "morePhotos": "fotografija",
+    "openPhoto": "Otvori fotografiju",
+    "tickerAria": "Ukratko o Vili Salute",
+    "tickerPause": "Zaustavi traku",
+    "tickerPlay": "Pokreni traku",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "booking": "recenzija sa Booking.com",
+    "oldSite": "sa starog sajta",
+    "prevReview": "Prethodna recenzija",
+    "nextReview": "Sledeća recenzija",
+    "allReviews": "Sve recenzije na Booking.com",
+    "priceNote": "Cene su orijentacione, sa dosadašnjeg sajta. Tačnu cenu za vaše datume vidite u rezervaciji.",
+    "footContact": "Kontakt",
+    "footPages": "Smeštaj",
+    "footMore": "Korisno",
+    "footPay": "Plaćanje karticom. Podatke o kartici unosite samo na zaštićenoj stranici banke.",
+    "footRights": "Vila Salute, Niš",
+    "reception": "Recepcija 24/7",
+    "checkout": "Odjava do 14:00",
+    "checkin": "Prijava od",
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "errReq": "Ovo polje je obavezno.",
+    "errEmail": "Unesite ispravnu email adresu.",
+    "formOk": "Hvala! Poruka je poslata, javljamo se uskoro.",
+    "formErr": "Poruka nije poslata. Pokušajte ponovo ili nas pozovite.",
+    "desc": {
+      "living": "dnevni deo",
+      "bed": "spavaći deo",
+      "jacuzzi": "đakuzi",
+      "bath": "kupatilo",
+      "tv": "TV zid",
+      "detail": "detalj",
+      "room": "soba",
+      "view": "pogled ka kupatilu"
+    },
+    "altTpl": "{room} u Vili Salute u Nišu – {desc}",
+    "cat": {
+      "sve": "Sve",
+      "sobe": "Sobe",
+      "kupatila": "Kupatila",
+      "dvoriste": "Dvorište",
+      "objekat": "Objekat"
+    },
+    "cal": {
+      "title": "Slobodni datumi",
+      "arrival": "Dolazak",
+      "departure": "Odlazak",
+      "nights1": "noćenje",
+      "nights2": "noćenja",
+      "nights5": "noćenja",
+      "pick": "Izaberite datum dolaska",
+      "pickOut": "Izaberite datum odlaska",
+      "free": "Slobodno",
+      "busy": "Zauzeto",
+      "few": "Poslednja slobodna soba",
+      "sel": "Vaš boravak",
+      "prevM": "Prethodni mesec",
+      "nextM": "Sledeći mesec",
+      "total": "Ukupno",
+      "clear": "Poništi",
+      "demo": "DEMO",
+      "demoNote": "Prikazani su probni podaci dok se kalendar ne poveže sa Booking-om.",
+      "busyRange": "U izabranom periodu nema slobodne sobe ovog tipa. Izaberite druge datume.",
+      "loading": "Učitavam slobodne datume…",
+      "dows": [
+        "Po",
+        "Ut",
+        "Sr",
+        "Če",
+        "Pe",
+        "Su",
+        "Ne"
+      ],
+      "months": [
+        "januar",
+        "februar",
+        "mart",
+        "april",
+        "maj",
+        "jun",
+        "jul",
+        "avgust",
+        "septembar",
+        "oktobar",
+        "novembar",
+        "decembar"
+      ],
+      "free1": "slobodna soba",
+      "freeN": "slobodne sobe"
+    },
+    "priceTpl": "od {n} €",
+    "country": "Srbija",
+    "crumbsAria": "Putanja",
+    "bookDates": "Rezerviši ove datume",
+    "roomTitle": "{name} u Nišu – Vila Salute",
+    "galleryFilter": "Filter fotografija",
+    "langPick": "Jezik"
+  },
+  "nav": [
+    [
+      "sobe",
+      "Sobe"
+    ],
+    [
+      "cene",
+      "Cene"
+    ],
+    [
+      "sadrzaji",
+      "Sadržaji"
+    ],
+    [
+      "galerija",
+      "Galerija"
+    ],
+    [
+      "lokacija",
+      "Lokacija"
+    ],
+    [
+      "kontakt",
+      "Kontakt"
+    ]
+  ],
+  "footNav": [
+    [
+      "sobe",
+      "Sve sobe"
+    ],
+    [
+      "cene",
+      "Cene i uslovi"
+    ],
+    [
+      "dzakuzi",
+      "Sobe sa đakuzijem"
+    ],
+    [
+      "porodice",
+      "Smeštaj za porodice"
+    ],
+    [
+      "aerodrom",
+      "Smeštaj blizu aerodroma"
+    ],
+    [
+      "vodic",
+      "Šta videti u Nišu"
+    ],
+    [
+      "galerija",
+      "Galerija"
+    ]
+  ],
+  "footMore": [
+    [
+      "o-nama",
+      "O nama"
+    ],
+    [
+      "faq",
+      "Česta pitanja"
+    ],
+    [
+      "lokacija",
+      "Kako do nas"
+    ],
+    [
+      "rezervacija",
+      "Rezervacija"
+    ]
+  ],
+  "legalNav": [
+    [
+      "uslovi",
+      "Uslovi kupovine"
+    ],
+    [
+      "otkazivanje",
+      "Otkazivanje i povraćaj"
+    ],
+    [
+      "privatnost",
+      "Privatnost"
+    ],
+    [
+      "kolacici",
+      "Kolačići"
+    ]
+  ],
+  "facts": [
+    "Besplatan privatni parking",
+    "Recepcija 24/7",
+    "Aerodrom na 3 km",
+    "Đakuzi u lux sobama",
+    "Brzi WiFi",
+    "Klima u svakoj sobi",
+    "Dvorište sa suncobranima"
+  ],
+  "rooms": {
+    "lux": {
+      "name": "Lux soba sa đakuzijem",
+      "short": "Lux soba",
+      "beds": "King-size krevet i dnevni deo",
+      "special": "Đakuzi u sobi",
+      "teaser": "Pet soba sa đakuzijem, king-size krevetom i odvojenim dnevnim delom.",
+      "h1": "Lux soba <i>sa đakuzijem</i> u Nišu",
+      "lead": "Đakuzi u sobi, king-size krevet i dnevni deo sa sofom. Pet ovakvih soba, svaka uređena malo drugačije.",
+      "body": [
+        "U lux sobi spavaći deo ima king-size krevet, a dnevni deo sofu i sto, pa soba ne liči na hotelski hodnik sa krevetom. Hidromasažna kada (đakuzi) je u samoj sobi, uz kupatilo sa tušem.",
+        "Imamo pet lux soba (brojevi 7, 8, 9, 10 i 11). Razlikuju se po nameštaju i boji: negde plavi somot i zelenilo, negde krem tonovi i drvena pregrada. Na fotografijama ispod su sve."
+      ],
+      "priceNote": "Sobe 7, 8 i 10 od 50 €, sobe 9 i 11 od 60 € po noćenju."
+    },
+    "romanticna": {
+      "name": "Romantična dvokrevetna soba",
+      "short": "Romantična soba",
+      "beds": "Queen krevet",
+      "special": "Balkon",
+      "teaser": "Soba za dvoje sa queen krevetom i balkonom.",
+      "h1": "Romantična soba <i>sa balkonom</i>",
+      "lead": "Soba za dvoje sa queen krevetom, tapetom sa cvetnim motivom i izlazom na balkon.",
+      "body": [
+        "Romantična soba je jedna (broj 6). Ima queen krevet, balkon i sopstveno kupatilo, a uređena je toplijim tonovima i tapetom sa cvetnim motivom.",
+        "Dobra je za par koji želi nešto prijatnije od obične dvokrevetne sobe, a ne treba mu đakuzi."
+      ]
+    },
+    "porodicna": {
+      "name": "Porodična soba",
+      "short": "Porodična soba",
+      "beds": "Pet kreveta",
+      "special": "Sopstveno kupatilo",
+      "teaser": "Pet kreveta u jednoj sobi, za porodicu ili ekipu na putu.",
+      "h1": "Porodična soba <i>za pet osoba</i>",
+      "lead": "Pet kreveta u jednoj sobi i sopstveno kupatilo. Za porodicu, prijatelje ili radnu ekipu na putu.",
+      "body": [
+        "Porodična soba (broj 1) prima do pet osoba. Kreveti su delom na sprat, kao na fotografijama, pa ostaje dovoljno mesta za torbe i ormar.",
+        "Soba ima sopstveno kupatilo sa tušem, klimu i TV. Parking je besplatan, pa je zgodna i kada putujete sa više stvari."
+      ]
+    },
+    "trokrevetna": {
+      "name": "Trokrevetna soba",
+      "short": "Trokrevetna soba",
+      "beds": "Bračni i singl krevet",
+      "special": "Sopstveno kupatilo",
+      "teaser": "Bračni i singl krevet, za troje.",
+      "h1": "Trokrevetna soba <i>u Nišu</i>",
+      "lead": "Bračni i singl krevet, sopstveno kupatilo i klima. Za troje, ili za dvoje kojima treba više mesta.",
+      "body": [
+        "Imamo dve trokrevetne sobe (brojevi 4 i 5). U svakoj je bračni krevet i jedan singl krevet, sopstveno kupatilo sa tušem, klima i TV.",
+        "Sobe se razlikuju po boji zidova; obe su na fotografijama ispod."
+      ]
+    },
+    "dvokrevetna": {
+      "name": "Dvokrevetna soba",
+      "short": "Dvokrevetna soba",
+      "beds": "Dva odvojena kreveta",
+      "special": "Sopstveno kupatilo",
+      "teaser": "Dva odvojena kreveta, za kolege na službenom putu ili prijatelje.",
+      "h1": "Dvokrevetna soba <i>sa odvojenim krevetima</i>",
+      "lead": "Dva odvojena kreveta, radni sto i sopstveno kupatilo. Najpovoljnija soba u Vili Salute.",
+      "body": [
+        "Dvokrevetne (twin) sobe su dve, brojevi 2 i 3. Svaka ima dva odvojena kreveta, radni sto, TV, klimu i sopstveno kupatilo sa tušem.",
+        "Dobre su za kolege na službenom putu i prijatelje koji ne žele bračni krevet."
+      ]
+    }
+  },
+  "roomFeatures": [
+    "Sopstveno kupatilo sa tušem",
+    "Besplatan pribor za kupanje",
+    "Klima-uređaj",
+    "Flat-screen TV",
+    "Besplatan brzi WiFi",
+    "Aparat za kafu i čaj",
+    "Sef",
+    "Sto",
+    "Posteljina i peškiri",
+    "Soba za nepušače"
+  ],
+  "roomFacts": {
+    "guests": "Broj osoba",
+    "beds": "Kreveti",
+    "special": "Posebno",
+    "units": "Broj soba",
+    "size": "Veličina",
+    "price": "Cena"
+  },
+  "roomHeads": {
+    "about": "O sobi",
+    "equip": "Oprema u sobi",
+    "facts": "Ukratko",
+    "cal": "Slobodni datumi za ovu sobu",
+    "other": "Ostale sobe",
+    "gallery": "Fotografije sobe"
+  },
+  "reviews": [
+    [
+      "Jovanović",
+      "Srbija",
+      "Boravak je bio apsolutno savršen! Hotel je izuzetno čist, sobe su prostrane, moderno uređene i veoma udobne. Osoblje je neverovatno ljubazno, profesionalno i uvek spremno da pomogne sa osmehom. Lokacija je odlična i dobro povezana sa centrom.",
+      "sr"
+    ],
+    [
+      "Djulejic",
+      "Italija",
+      "Ljubazno osoblje, udoban smeštaj, lepa popločana bašta sa suncobranima, dobar enterijer, pristup objektu, parking-mesto.",
+      "sr"
+    ],
+    [
+      "Vieira",
+      "Portugal",
+      "Perfect! People are very nice and kind, the room is very clean and comfortable. Thank you so much!",
+      "en"
+    ],
+    [
+      "Brigitta",
+      "Rumunija",
+      "Clean, 24h front desk, private parking. Good for transit stay.",
+      "en"
+    ],
+    [
+      "Oliver",
+      "Srbija",
+      "Domaćin vrh, svaka čast. Sve pohvale, uredno, čisto.",
+      "sr"
+    ],
+    [
+      "Milan",
+      "Srbija",
+      "Profesionalan odnos osoblja, potpuno transparentno i super komunikacija.",
+      "sr"
+    ],
+    [
+      "Milos",
+      "Srbija",
+      "Sve mi se dopalo, sve preporuke za hotel i za vlasnika.",
+      "sr"
+    ]
+  ],
+  "oldReviews": [
+    [
+      "Goran",
+      "Srbija",
+      "Pohvalio je ljubazno osoblje, čistoću i toplinu prijema."
+    ],
+    [
+      "Andrzej",
+      "Poljska",
+      "Izdvojio je uslugu, lak pristup objektu i čiste sobe."
+    ],
+    [
+      "Tatiana",
+      "Bugarska",
+      "Navela je recepciju 24h, parking, prostrane moderne sobe i dobar WiFi."
+    ]
+  ],
+  "pages": {
+    "index": {
+      "title": "Smeštaj u Nišu sa parkingom – Vila Salute | Sobe i đakuzi",
+      "description": "Pansion Vila Salute u Nišu: 11 soba, lux sobe sa đakuzijem, besplatan parking, recepcija 24/7 i aerodrom na 3 km. Rezervišite direktno.",
+      "h1a": "Sobe u Nišu,",
+      "h1b": "neke i sa đakuzijem",
+      "lead": "Jedanaest soba, od dvokrevetne do lux sobe sa đakuzijem. Besplatan parking, recepcija 24/7 i aerodrom na 3 km.",
+      "roomsH": "Pet tipova soba",
+      "roomsP": "Svaka ima svoje kupatilo, klimu, TV i aparat za kafu i čaj. Cene su po noćenju.",
+      "whyH": "Ukratko o kući",
+      "why": [
+        "Besplatan privatni parking",
+        "Recepcija 24/7, i&nbsp;kad stignete u&nbsp;ponoć",
+        "Aerodrom Konstantin Veliki na 3&nbsp;km",
+        "<em>Đakuzi</em> u&nbsp;svakoj lux sobi",
+        "Klima, brzi WiFi i&nbsp;aparat za kafu u&nbsp;svim sobama"
+      ],
+      "whyLink": "Svi sadržaji i usluge",
+      "houseH": "Kuća, dvorište i&nbsp;kupatila",
+      "houseLink": "Cela galerija",
+      "revH": "Šta gosti pišu",
+      "revP": "Prave recenzije, prenete doslovno sa Booking.com. Prevucite karticu ili koristite strelice.",
+      "locH": "Dimitrija Tucovića 153, Niš",
+      "locP": "Blizu autoputa i aerodroma Konstantin Veliki, sa gradskim autobusom ispred kuće. Za one koji su u Nišu na proputovanju, ali i za vikend u gradu.",
+      "locLink": "Kako do nas",
+      "closeA": "Vidimo se",
+      "closeB": "u Nišu."
+    },
+    "sobe": {
+      "title": "Sobe u Nišu – đakuzi, porodična, dvokrevetna | Vila Salute",
+      "description": "Pet tipova soba u Vili Salute u Nišu: lux soba sa đakuzijem, romantična, porodična za 5, trokrevetna i dvokrevetna. Cene od 28 € po noćenju.",
+      "h1": "Sobe <i>u Vili Salute</i>",
+      "lead": "Jedanaest soba u pet tipova. Sve imaju sopstveno kupatilo, klimu, TV, brzi WiFi i aparat za kafu i čaj.",
+      "compare": "Sve sobe imaju istu osnovnu opremu",
+      "compareP": "Razlika je u veličini, krevetima i u tome da li soba ima đakuzi ili balkon."
+    },
+    "rezervacija": {
+      "title": "Rezervacija sobe u Nišu – direktno | Vila Salute",
+      "description": "Izaberite sobu i datume u kalendaru, vidite ukupnu cenu i rezervišite Vilu Salute u Nišu direktno: avans karticom ili upit bez plaćanja.",
+      "h1": "Rezervacija",
+      "lead": "Izaberite sobu i datume. Cenu računamo odmah, a rezervaciju potvrđujete avansom karticom ili šaljete upit bez plaćanja.",
+      "s1": "Soba",
+      "s2": "Datumi",
+      "s3": "Vaši podaci",
+      "s4": "Kako želite da potvrdite",
+      "fName": "Ime",
+      "fSurname": "Prezime",
+      "fEmail": "Email",
+      "fPhone": "Telefon",
+      "fPhoneHint": "Sa pozivnim brojem, npr. +381 …",
+      "fGuests": "Broj osoba",
+      "fNote": "Napomena",
+      "fNoteHint": "Vreme dolaska, krevetac za bebu, bilo šta što treba da znamo.",
+      "payTitle": "Plati avans karticom",
+      "payText": "Plaćate {pct}% sada, na zaštićenoj stranici banke. Ostatak na licu mesta.",
+      "inqTitle": "Pošalji upit bez plaćanja",
+      "inqText": "Proveravamo dostupnost i javljamo se emailom ili telefonom.",
+      "terms": "Pročitao/la sam <a href='{uslovi}'>uslove kupovine</a> i <a href='{otkazivanje}'>uslove otkazivanja</a> i saglasan/na sam sa njima.",
+      "submitPay": "Nastavi na plaćanje",
+      "submitInq": "Pošalji upit",
+      "sumTitle": "Vaša rezervacija",
+      "sumRoom": "Soba",
+      "sumIn": "Dolazak",
+      "sumOut": "Odlazak",
+      "sumNights": "Noćenja",
+      "sumPrice": "Cena po noćenju",
+      "sumTotal": "Ukupno",
+      "sumDeposit": "Avans sada",
+      "sumEmpty": "Izaberite sobu i datume.",
+      "secure": "Podatke o kartici nikada ne unosite na našem sajtu: plaćanje se obavlja na zaštićenoj stranici banke (3D Secure).",
+      "convNote": "Konačan iznos računa server iz važećeg cenovnika, ne iz vašeg pregledača.",
+      "errDates": "Izaberite datume dolaska i odlaska.",
+      "errRoom": "Izaberite sobu.",
+      "errTerms": "Potvrdite da ste pročitali uslove.",
+      "sending": "Šaljem…",
+      "inqOk": "Upit je poslat. Broj upita: {ref}. Javljamo se uskoro.",
+      "apiDown": "Rezervacioni sistem trenutno nije dostupan. Pozovite nas na +381 65 940 0200 ili pišite na vilasalutelux@gmail.com."
+    },
+    "cene": {
+      "title": "Cene smeštaja u Nišu i uslovi boravka | Vila Salute",
+      "description": "Cenovnik soba Vile Salute u Nišu po noćenju, prijava i odjava, deca, ljubimci, avans, otkazivanje i načini plaćanja.",
+      "h1": "Cene <i>i uslovi</i>",
+      "lead": "Cene po noćenju za sobu, ne po osobi. Tačan iznos za vaše datume vidite u kalendaru rezervacije.",
+      "thRoom": "Soba",
+      "thGuests": "Osobe",
+      "thBeds": "Kreveti",
+      "thPrice": "Po noćenju",
+      "termsH": "Uslovi boravka",
+      "terms": [
+        [
+          "Prijava",
+          "Od [OD KLIJENTA]"
+        ],
+        [
+          "Odjava",
+          "Do 14:00 <!-- POTVRDITI SA KLIJENTOM: iz recenzije gosta -->"
+        ],
+        [
+          "Deca",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Kućni ljubimci",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Avans",
+          "Pri online rezervaciji plaća se avans od [OD KLIJENTA – predlog 30%] iznosa boravka, ostatak na licu mesta."
+        ],
+        [
+          "Otkazivanje",
+          "[OD KLIJENTA] Detalji su na stranici <a href='{otkazivanje}'>Otkazivanje i povraćaj</a>."
+        ],
+        [
+          "Plaćanje na licu mesta",
+          "Platnom karticom. Gotovina: [OD KLIJENTA]"
+        ],
+        [
+          "Online plaćanje",
+          "Visa, Mastercard, Maestro i DinaCard, na zaštićenoj stranici banke."
+        ],
+        [
+          "Boravišna taksa",
+          "[OD KLIJENTA]"
+        ],
+        [
+          "Valuta",
+          "Cene su prikazane u evrima. Naplata: [OD KLIJENTA – RSD ili EUR]. Vidi napomenu o konverziji u <a href='{uslovi}'>uslovima kupovine</a>."
+        ]
+      ]
+    },
+    "sadrzaji": {
+      "title": "Sadržaji – parking, recepcija 24/7, WiFi | Vila Salute Niš",
+      "description": "Besplatan privatni parking, recepcija 24/7, brzi WiFi, bar, dvorište sa suncobranima, čuvanje prtljaga i izleti u Vili Salute u Nišu.",
+      "h1": "Sadržaji <i>i usluge</i>",
+      "lead": "Sve što imate uz sobu, bez doplate, osim gde je drugačije navedeno.",
+      "groups": [
+        [
+          "Dolazak i parking",
+          [
+            [
+              "Besplatan privatni parking",
+              "Za goste Vile Salute. <!-- POTVRDITI: broj mesta --> "
+            ],
+            [
+              "Recepcija 24/7",
+              "Možete stići i kasno uveče ili rano ujutru."
+            ],
+            [
+              "Čuvanje prtljaga",
+              "Ako stignete pre prijave ili putujete dalje posle odjave."
+            ],
+            [
+              "Aerodromski transfer",
+              "[OD KLIJENTA]"
+            ]
+          ]
+        ],
+        [
+          "U sobi",
+          [
+            [
+              "Sopstveno kupatilo",
+              "Tuš, besplatan pribor za kupanje, peškiri."
+            ],
+            [
+              "Klima i TV",
+              "Klima-uređaj i flat-screen TV u svakoj sobi."
+            ],
+            [
+              "Brzi WiFi",
+              "Besplatan; gosti su ga na Booking-u ocenili sa 8,8."
+            ],
+            [
+              "Kafa i čaj",
+              "Aparat za kafu i čaj u svim sobama."
+            ],
+            [
+              "Sef i sto",
+              "U sobama."
+            ],
+            [
+              "Đakuzi",
+              "Hidromasažna kada u svih pet lux soba."
+            ]
+          ]
+        ],
+        [
+          "Zajednički prostor",
+          [
+            [
+              "Bar",
+              "Za piće uz razgovor. <!-- POTVRDITI: radno vreme bara --> "
+            ],
+            [
+              "Dvorište i terasa",
+              "Popločano dvorište sa zelenilom i suncobranima."
+            ],
+            [
+              "Zajednički prostor",
+              "Za predah između obaveza."
+            ]
+          ]
+        ],
+        [
+          "Ostalo",
+          [
+            [
+              "Izleti",
+              "Pomažemo oko organizacije izleta po Nišu i okolini."
+            ],
+            [
+              "Plaćanje karticom",
+              "Na licu mesta, i online avans pri rezervaciji."
+            ],
+            [
+              "Jezici",
+              "Osoblje govori srpski, engleski, hrvatski i makedonski."
+            ],
+            [
+              "Sobe za nepušače",
+              "Pušenje u sobama nije dozvoljeno."
+            ]
+          ]
+        ]
+      ]
+    },
+    "galerija": {
+      "title": "Galerija – sobe, kupatila i dvorište | Vila Salute Niš",
+      "description": "Fotografije Vile Salute u Nišu: lux sobe sa đakuzijem, porodična, trokrevetna i dvokrevetna soba, kupatila, dvorište i objekat.",
+      "h1": "Galerija",
+      "lead": "Sve fotografije su iz Vile Salute. Kliknite na sliku za prikaz preko celog ekrana."
+    },
+    "lokacija": {
+      "title": "Kako do nas – Dimitrija Tucovića 153, Niš | Vila Salute",
+      "description": "Vila Salute je u Nišu, Dimitrija Tucovića 153, 3 km od aerodroma Konstantin Veliki, blizu autoputa. Mapa i uputstva za dolazak.",
+      "h1": "Kako <i>do nas</i>",
+      "lead": "Dimitrija Tucovića 153, 18000 Niš. Blizu autoputa, 3 km od aerodroma, sa stanicom gradskog prevoza ispred kuće.",
+      "openMaps": "Otvori u Google mapama",
+      "ways": [
+        [
+          "Sa autoputa",
+          "Gosti nam pišu da smo blizu autoputa, pa je Vila Salute zgodna za noćenje na putu kroz Srbiju. Tačan opis skretanja sa autoputa: [OD KLIJENTA]. U navigaciju unesite: Dimitrija Tucovića 153, Niš."
+        ],
+        [
+          "Sa aerodroma Konstantin Veliki",
+          "Aerodrom je udaljen 3 km. Taksi je najbrži način. Transfer sa aerodroma: [OD KLIJENTA]."
+        ],
+        [
+          "Iz centra grada",
+          "[OD KLIJENTA – udaljenost i preporučen put do centra]"
+        ],
+        [
+          "Gradskim prevozom",
+          "Stanica gradskog autobusa je ispred kuće. Linije: [OD KLIJENTA]."
+        ],
+        [
+          "Parking",
+          "Besplatan privatni parking za goste."
+        ]
+      ],
+      "mapAria": "Mapa okoline Vile Salute. Prevucite za pomeranje.",
+      "zoomIn": "Uvećaj mapu",
+      "zoomOut": "Umanji mapu",
+      "recenter": "Vrati na Vilu Salute",
+      "directions": "Uputstva do vile",
+      "pins": {
+        "airport": "Aerodrom Konstantin Veliki",
+        "centre": "Trg kralja Milana",
+        "fortress": "Niška tvrđava"
+      }
+    },
+    "vodic": {
+      "title": "Šta videti u Nišu – vodič za goste | Vila Salute",
+      "description": "Niška tvrđava, Ćele kula, Medijana, Kazandžijsko sokače, Bubanj, Logor Crveni krst, Niška Banja, Sićevačka klisura, Nišville i Filmski susreti.",
+      "h1": "Šta videti <i>u Nišu</i>",
+      "lead": "Kratak vodič za goste: mesta koja vredi obići tokom boravka. Radno vreme i cene ulaznica proverite pre polaska.",
+      "check": "Radno vreme i ulaznice: [PROVERITI]",
+      "places": [
+        [
+          "Niška tvrđava",
+          "Tvrđava na obali Nišave, u samom centru grada, sagrađena u 18. veku na mestu starijih utvrđenja. Danas je park sa šetalištima, ostacima starih građevina i prostorom gde se leti održavaju koncerti i festivali."
+        ],
+        [
+          "Ćele kula",
+          "Kula sagrađena 1809. godine od lobanja srpskih ustanika poginulih u boju na Čegru. Jedan od najpoznatijih spomenika srpske istorije, danas pod zaštitom i natkrivena kapelom."
+        ],
+        [
+          "Medijana",
+          "Arheološko nalazište kasnoantičke carske rezidencije, na istočnom izlazu iz grada. Niš (Naissus) je rodno mesto cara Konstantina Velikog, po kome je nazvan i niški aerodrom."
+        ],
+        [
+          "Kazandžijsko sokače",
+          "Stara zanatska ulica u centru, nekada ulica kazandžija. Danas je puna kafića i kafana i najlakše je mesto za prvo veče u Nišu."
+        ],
+        [
+          "Spomen park Bubanj",
+          "Memorijalni park posvećen žrtvama streljanja u Drugom svetskom ratu, poznat po spomeniku u obliku tri stisnute pesnice. Mirno mesto za šetnju."
+        ],
+        [
+          "Logor Crveni krst",
+          "Jedan od retko očuvanih nacističkih logora u Evropi, danas muzej. Poznat po masovnom bekstvu zatočenika 1942. godine."
+        ],
+        [
+          "Niška Banja",
+          "Banjsko mesto istočno od grada, sa parkom, termalnim izvorima i šetalištima. Dobro za pola dana van grada."
+        ],
+        [
+          "Sićevačka klisura",
+          "Klisura reke Nišave između Niša i Bele Palanke, park prirode sa vidikovcima, stazama i manastirima u okolini. Za izlet automobilom."
+        ],
+        [
+          "Nišville i Filmski susreti",
+          "Nišville je međunarodni džez festival koji se leti održava na Tvrđavi. Filmski susreti su festival glumačkih ostvarenja u srpskom filmu, jedan od najstarijih filmskih festivala u zemlji. Tačne datume za tekuću godinu proverite na sajtovima festivala."
+        ]
+      ],
+      "closeH": "Gde odsesti posle obilaska",
+      "closeP": "Vila Salute ima besplatan parking, pa možete ostaviti auto i obilaziti grad taksijem ili gradskim prevozom. Za par preporučujemo <a href='{lux}'>lux sobu sa đakuzijem</a>, za porodicu <a href='{porodicna}'>porodičnu sobu za pet osoba</a>."
+    },
+    "aerodrom": {
+      "title": "Smeštaj blizu aerodroma Niš – 3 km, parking, recepcija 24/7",
+      "description": "Vila Salute je 3 km od aerodroma Konstantin Veliki u Nišu: recepcija 24/7 za kasne dolaske, besplatan parking, sobe za tranzit na Koridoru 10.",
+      "h1": "Smeštaj blizu <i>aerodroma Niš</i>",
+      "lead": "Tri kilometra od aerodroma Konstantin Veliki, sa recepcijom koja radi 24 sata i besplatnim parkingom.",
+      "blocks": [
+        [
+          "Kasni let? Recepcija radi celu noć.",
+          "Recepcija u Vili Salute radi 24/7, pa vas neko dočeka i kad let kasni. Aerodrom je udaljen 3 km."
+        ],
+        [
+          "Na putu kroz Srbiju",
+          "Ako putujete Koridorom 10, iz Nemačke, Rumunije, Bugarske, Severne Makedonije ili Turske, blizu smo autoputa. Gošća iz Rumunije je napisala: „Good for transit stay.“"
+        ],
+        [
+          "Parking za auto, i za kombi",
+          "Privatni parking je besplatan za goste. <!-- POTVRDITI: da li ima mesta za kombi/prikolicu --> Za veće grupe tu je porodična soba sa pet kreveta."
+        ],
+        [
+          "Rano ujutru dalje",
+          "Odjava je do 14:00, pa nema žurbe ako ste stigli kasno. <!-- POTVRDITI odjavu --> Čuvamo prtljag ako ostajete u gradu posle odjave."
+        ]
+      ],
+      "roomsH": "Koju sobu uzeti za jednu noć",
+      "roomsP": "Za samca ili kolege: <a href='{dvokrevetna}'>dvokrevetna soba</a> od 28 €. Za troje: <a href='{trokrevetna}'>trokrevetna</a>. Za porodicu ili ekipu: <a href='{porodicna}'>porodična soba za pet</a>. Ako ste umorni od puta, <a href='{lux}'>lux soba sa đakuzijem</a>."
+    },
+    "o-nama": {
+      "title": "O nama – Vila Salute, pansion u Nišu",
+      "description": "Vila Salute je porodični pansion u Nišu sa 11 soba i recepcijom 24/7. Upoznajte kuću i domaćine.",
+      "h1": "O <i>Vili Salute</i>",
+      "lead": "Gradski pansion u Nišu, sa jedanaest soba i recepcijom koja radi 24 sata.",
+      "blocks": [
+        [
+          "Kuća",
+          "Vila Salute je u ulici Dimitrija Tucovića 153 u Nišu. Ima jedanaest soba u pet tipova, od dvokrevetne do lux sobe sa đakuzijem, popločano dvorište sa suncobranima i bar. Godina otvaranja i istorija kuće: [OD KLIJENTA]"
+        ],
+        [
+          "Domaćini",
+          "[OD KLIJENTA – ko vodi Vilu Salute, od kada, nekoliko rečenica u prvom licu i fotografija domaćina]"
+        ],
+        [
+          "Šta gosti ističu",
+          "U recenzijama na Booking.com gosti najčešće pominju ljubazno osoblje, čistoću i parking. Osoblje je na Booking-u ocenjeno sa 8,8."
+        ]
+      ]
+    },
+    "kontakt": {
+      "title": "Kontakt – telefon, Viber, WhatsApp | Vila Salute Niš",
+      "description": "Pozovite Vilu Salute u Nišu na +381 18 262 490 ili +381 65 940 0200 (Viber, WhatsApp), pišite na vilasalutelux@gmail.com ili pošaljite upit.",
+      "h1": "Kontakt",
+      "lead": "Recepcija radi 24/7. Najbrže je da pozovete ili pišete na Viber ili WhatsApp.",
+      "kTel": "Telefon",
+      "kMob": "Mobilni, Viber, WhatsApp",
+      "kMail": "Email",
+      "kAddr": "Adresa",
+      "formH": "Pošaljite upit",
+      "fName": "Ime i prezime",
+      "fEmail": "Email",
+      "fPhone": "Telefon (nije obavezno)",
+      "fMsg": "Poruka",
+      "fMsgHint": "Datumi, broj osoba, pitanje.",
+      "fConsent": "Slažem se da se moji podaci koriste samo da bi mi se odgovorilo na upit. Više u <a href='{privatnost}'>politici privatnosti</a>.",
+      "send": "Pošalji upit",
+      "subject": "Upit sa sajta vilasalute.com"
+    },
+    "faq": {
+      "title": "Česta pitanja – parking, prijava, đakuzi | Vila Salute Niš",
+      "description": "Odgovori na najčešća pitanja o Vili Salute u Nišu: parking, recepcija, odjava, đakuzi, WiFi, plaćanje karticom, jezici i udaljenost od aerodroma.",
+      "h1": "Česta <i>pitanja</i>",
+      "lead": "Ako ne nađete odgovor, pozovite nas: recepcija radi 24/7.",
+      "items": [
+        [
+          "Da li imate parking?",
+          "Da, besplatan privatni parking za goste.",
+          true
+        ],
+        [
+          "Da li recepcija radi noću?",
+          "Da, recepcija radi 24 sata, svakog dana. Možete stići i posle ponoći.",
+          true
+        ],
+        [
+          "Koliko ste udaljeni od aerodroma?",
+          "Aerodrom Konstantin Veliki je na 3 km.",
+          true
+        ],
+        [
+          "Kada je prijava, a kada odjava?",
+          "Odjava je do 14:00. Prijava: [OD KLIJENTA]",
+          false
+        ],
+        [
+          "Koje sobe imaju đakuzi?",
+          "Svih pet lux soba (brojevi 7, 8, 9, 10 i 11) imaju hidromasažnu kadu u sobi.",
+          true
+        ],
+        [
+          "Da li svaka soba ima svoje kupatilo?",
+          "Da, svaka soba ima sopstveno kupatilo sa tušem, peškirima i besplatnim priborom za kupanje.",
+          true
+        ],
+        [
+          "Da li ima WiFi?",
+          "Da, besplatan brzi WiFi. Gosti su ga na Booking-u ocenili sa 8,8.",
+          true
+        ],
+        [
+          "Mogu li da platim karticom?",
+          "Da, karticom na licu mesta. Pri online rezervaciji avans plaćate karticom na zaštićenoj stranici banke.",
+          true
+        ],
+        [
+          "Koje jezike govori osoblje?",
+          "Srpski, engleski, hrvatski i makedonski.",
+          true
+        ],
+        [
+          "Mogu li da ostavim prtljag?",
+          "Da, čuvamo prtljag pre prijave i posle odjave.",
+          true
+        ],
+        [
+          "Da li je doručak uključen?",
+          "[OD KLIJENTA]",
+          false
+        ],
+        [
+          "Da li su dozvoljeni kućni ljubimci?",
+          "[OD KLIJENTA]",
+          false
+        ],
+        [
+          "Kako da otkažem rezervaciju?",
+          "Pozovite nas ili pošaljite email. Uslovi i rokovi su na stranici <a href='{otkazivanje}'>Otkazivanje i povraćaj</a>.",
+          false
+        ]
+      ]
+    },
+    "uslovi": {
+      "title": "Uslovi kupovine – Vila Salute, Niš",
+      "description": "Uslovi online rezervacije i plaćanja u Vili Salute u Nišu: podaci o trgovcu, cene, plaćanje karticom, konverzija valuta i zaštita podataka o kartici.",
+      "h1": "Uslovi kupovine",
+      "lead": "Uslovi pod kojima rezervišete i plaćate smeštaj preko sajta vilasalute.com.",
+      "body": [
+        "<h2>Podaci o trgovcu</h2>",
+        "<ul><li>Naziv: [OD KLIJENTA – pun naziv firme ili preduzetnika]</li><li>Sedište: Dimitrija Tucovića 153, 18000 Niš, Srbija <!-- POTVRDITI: sedište firme može biti drugačije od adrese objekta --></li><li>PIB: [OD KLIJENTA]</li><li>Matični broj: [OD KLIJENTA]</li><li>Šifra delatnosti: [OD KLIJENTA]</li><li>Telefon: +381 18 262 490, +381 65 940 0200</li><li>Email: vilasalutelux@gmail.com</li><li>Web: https://vilasalute.com</li></ul>",
+        "<h2>Usluga</h2>",
+        "<p>Preko sajta rezervišete smeštaj (noćenje) u Vili Salute u Nišu. Opis svake sobe, kapacitet, oprema i cena navedeni su na stranici sobe. Rezervacija je potvrđena kada primite email potvrdu sa brojem rezervacije.</p>",
+        "<h2>Cene</h2>",
+        "<p>Cene su po sobi i po noćenju. Konačna cena za izabrani period obračunava se na serveru prema važećem cenovniku i prikazuje pre plaćanja. Boravišna taksa: [OD KLIJENTA]. Cene su izražene sa PDV-om / trgovac nije u sistemu PDV-a: [OD KLIJENTA].</p>",
+        "<h2>Načini plaćanja</h2>",
+        "<p>Pri online rezervaciji plaćate avans od [OD KLIJENTA]% iznosa boravka platnom karticom (Visa, Mastercard, Maestro, DinaCard). Ostatak plaćate na licu mesta. Možete poslati i upit bez plaćanja; tada vas kontaktiramo radi potvrde.</p>",
+        "<h2>Izjava o konverziji</h2>",
+        "<p>Sva plaćanja biće izvršena u valuti Republike Srbije, dinarima (RSD). <!-- POTVRDITI SA BANKOM: RSD ili EUR --> Cene u evrima su informativne i preračunavaju se po srednjem kursu Narodne banke Srbije na dan plaćanja. Iznos za koji se zadužuje vaša platna kartica biće izražen u vašoj lokalnoj valuti kroz konverziju po kursu koji koriste kartičarske organizacije, a koji nama u trenutku transakcije ne može biti poznat. Zbog toga je moguća manja razlika u odnosu na cenu navedenu na sajtu.</p>",
+        "<h2>Zaštita podataka o platnoj kartici</h2>",
+        "<p>Podatke o kartici unosite isključivo na zaštićenoj stranici banke, a ne na našem sajtu. Podaci se prenose šifrovano (TLS), a banka ih obrađuje po standardu PCI DSS. Vila Salute ni u jednom trenutku nema pristup broju kartice, datumu isteka ni CVV kodu. Plaćanje je zaštićeno sistemom 3D Secure (Visa Secure, Mastercard Identity Check).</p>",
+        "<h2>Otkazivanje i povraćaj</h2>",
+        "<p>Uslovi otkazivanja i povraćaja novca navedeni su na stranici <a href='{otkazivanje}'>Otkazivanje i povraćaj</a>. Povraćaj se uvek vrši na istu karticu kojom je plaćeno.</p>",
+        "<h2>Reklamacije</h2>",
+        "<p>Reklamaciju možete podneti emailom na vilasalutelux@gmail.com ili na recepciji. Odgovaramo u roku od 8 dana od prijema, u skladu sa Zakonom o zaštiti potrošača. <!-- POTVRDITI SA KLIJENTOM --></p>",
+        "<h2>Zaštita privatnosti</h2>",
+        "<p>Lične podatke koristimo samo za realizaciju rezervacije. Više u <a href='{privatnost}'>politici privatnosti</a>.</p>"
+      ]
+    },
+    "otkazivanje": {
+      "title": "Otkazivanje i povraćaj novca – Vila Salute, Niš",
+      "description": "Kako se otkazuje rezervacija u Vili Salute u Nišu, rokovi, povraćaj avansa na platnu karticu i šta važi kod nedolaska.",
+      "h1": "Otkazivanje <i>i povraćaj</i>",
+      "lead": "Pravila za otkazivanje rezervacije i povraćaj uplaćenog avansa.",
+      "body": [
+        "<h2>Kako da otkažete</h2>",
+        "<p>Rezervaciju otkazujete emailom na vilasalutelux@gmail.com ili telefonom +381 65 940 0200, uz broj rezervacije. Potvrdu otkazivanja šaljemo emailom.</p>",
+        "<h2>Rokovi</h2>",
+        "<ul><li>Besplatno otkazivanje do: [OD KLIJENTA – npr. broj dana pre dolaska]</li><li>Kasnije otkazivanje: [OD KLIJENTA – koji deo avansa se zadržava]</li><li>Nedolazak bez otkazivanja: [OD KLIJENTA]</li></ul>",
+        "<h2>Povraćaj novca</h2>",
+        "<p>Ako imate pravo na povraćaj, novac vraćamo isključivo na istu platnu karticu kojom je avans plaćen, preko banke. Rok za povraćaj: [OD KLIJENTA – najčešće do 14 dana]. Koliko brzo će novac biti vidljiv na računu zavisi od banke izdavaoca kartice.</p>",
+        "<h2>Otkazivanje sa naše strane</h2>",
+        "<p>Ako iz bilo kog razloga ne možemo da obezbedimo rezervisanu sobu, vraćamo ceo uplaćeni iznos ili, uz vašu saglasnost, nudimo drugu sobu.</p>"
+      ]
+    },
+    "privatnost": {
+      "title": "Politika privatnosti – Vila Salute, Niš",
+      "description": "Koje lične podatke Vila Salute prikuplja pri rezervaciji i upitu, zašto, koliko dugo ih čuva i koja su vaša prava po Zakonu o zaštiti podataka o ličnosti.",
+      "h1": "Politika <i>privatnosti</i>",
+      "lead": "Kratko i jasno: koje podatke prikupljamo, zašto i šta možete da tražite.",
+      "body": [
+        "<h2>Rukovalac podacima</h2>",
+        "<p>[OD KLIJENTA – naziv firme], Dimitrija Tucovića 153, 18000 Niš, PIB [OD KLIJENTA]. Kontakt za pitanja o podacima: vilasalutelux@gmail.com.</p>",
+        "<h2>Koje podatke prikupljamo</h2>",
+        "<ul><li>Pri rezervaciji: ime, prezime, email, telefon, broj osoba, datumi boravka i napomena.</li><li>Pri upitu preko kontakt forme: ime, email, telefon (ako ga unesete) i poruka.</li><li>Pri plaćanju: status transakcije, autorizacioni kod i broj narudžbine koje nam šalje banka. Podatke o kartici ne primamo i ne čuvamo.</li></ul>",
+        "<h2>Zašto</h2>",
+        "<p>Isključivo da bismo realizovali rezervaciju, odgovorili na upit i ispunili zakonske obaveze (npr. prijava boravka gostiju). Podatke ne prodajemo i ne koristimo za reklame.</p>",
+        "<h2>Ko još vidi podatke</h2>",
+        "<ul><li>Banka / platni procesor, za online plaćanje.</li><li>Poruke sa kontakt forme čuvaju se na serveru sajta i stižu nam mejlom.</li><li>Hosting provajder sajta: [OD KLIJENTA].</li></ul>",
+        "<h2>Koliko dugo</h2>",
+        "<p>Podatke o rezervaciji čuvamo koliko zakon nalaže za evidenciju gostiju i knjigovodstvo; poruke sa kontakt forme do [OD KLIJENTA].</p>",
+        "<h2>Vaša prava</h2>",
+        "<p>Po Zakonu o zaštiti podataka o ličnosti imate pravo da tražite uvid, ispravku ili brisanje podataka, ograničenje obrade i da podnesete pritužbu Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti. Zahtev pošaljite na vilasalutelux@gmail.com.</p>",
+        "<h2>Kolačići</h2>",
+        "<p>O kolačićima pišemo na stranici <a href='{kolacici}'>Kolačići</a>.</p>"
+      ]
+    },
+    "kolacici": {
+      "title": "Kolačići – Vila Salute, Niš",
+      "description": "Sajt Vile Salute koristi samo neophodne kolačiće za rezervaciju. Bez analitike i reklamnih kolačića.",
+      "h1": "Kolačići",
+      "lead": "Sajt koristi samo ono što je neophodno da rezervacija radi.",
+      "body": [
+        "<h2>Neophodni kolačići</h2>",
+        "<p>Pri rezervaciji koristimo jedan kolačić sesije koji štiti formu od zloupotrebe (CSRF) i pamti izabrane datume dok ne završite. Briše se kada zatvorite pregledač.</p>",
+        "<h2>Analitika i reklame</h2>",
+        "<p>Ne koristimo analitiku, piksele društvenih mreža ni reklamne kolačiće. <!-- Ako klijent kasnije uvede analitiku, ovde dodati opis i baner za saglasnost. --></p>",
+        "<h2>Mapa</h2>",
+        "<p>Na stranici „Kako do nas“ mapa se prikazuje iz OpenStreetMap-a. Pregledač tada preuzima delove mape sa servera OpenStreetMap-a, koji vide vašu IP adresu, kao kod svake slike sa drugog sajta. Mapa ne postavlja kolačiće. Dugmad „Uputstva do vile“ i „Otvori u Google mapama“ vode na Google, gde važe njihova pravila.</p>",
+        "<h2>Stranica banke</h2>",
+        "<p>Kada pređete na plaćanje, stranica banke koristi svoje kolačiće neophodne za bezbedno plaćanje.</p>"
+      ]
+    },
+    "uspeh": {
+      "title": "Plaćanje uspešno – Vila Salute",
+      "description": "Potvrda uspešnog plaćanja avansa za rezervaciju u Vili Salute u Nišu.",
+      "h1": "Plaćanje <i>je uspelo</i>",
+      "lead": "Hvala! Rezervacija je potvrđena. Potvrdu smo poslali i na vaš email.",
+      "rows": [
+        [
+          "Broj rezervacije",
+          "ref"
+        ],
+        [
+          "Broj narudžbine",
+          "oid"
+        ],
+        [
+          "Status transakcije",
+          "status"
+        ],
+        [
+          "Autorizacioni kod",
+          "auth"
+        ],
+        [
+          "Datum i vreme",
+          "date"
+        ],
+        [
+          "Soba",
+          "room"
+        ],
+        [
+          "Dolazak – odlazak",
+          "dates"
+        ],
+        [
+          "Uplaćeni iznos",
+          "amount"
+        ]
+      ],
+      "note": "Sačuvajte ovu stranicu ili email sa potvrdom. Za izmene pozovite +381 65 940 0200.",
+      "loading": "Učitavam podatke o plaćanju…"
+    },
+    "neuspeh": {
+      "title": "Plaćanje nije uspelo – Vila Salute",
+      "description": "Plaćanje avansa za rezervaciju u Vili Salute nije uspelo. Račun nije zadužen.",
+      "h1": "Plaćanje <i>nije uspelo</i>",
+      "lead": "Vaša platna kartica nije zadužena. Termin čuvamo još kratko, pa možete pokušati ponovo.",
+      "rows": [
+        [
+          "Broj narudžbine",
+          "oid"
+        ],
+        [
+          "Status transakcije",
+          "status"
+        ],
+        [
+          "Datum i vreme",
+          "date"
+        ],
+        [
+          "Razlog",
+          "reason"
+        ]
+      ],
+      "retry": "Pokušaj ponovo",
+      "note": "Najčešći razlozi: pogrešno unet kod za 3D Secure, nedovoljno sredstava ili kartica nije omogućena za plaćanje na internetu. Ako problem ostane, pozovite +381 65 940 0200.",
+      "loading": "Učitavam podatke o plaćanju…"
+    },
+    "404": {
+      "title": "Stranica nije pronađena – Vila Salute",
+      "description": "Tražena stranica ne postoji na sajtu Vile Salute.",
+      "h1": "Ova stranica <i>ne postoji</i>",
+      "lead": "Možda je adresa promenjena. Evo kuda možete dalje:"
+    },
+    "dzakuzi": {
+      "title": "Sobe sa đakuzijem u Nišu – lux sobe | Vila Salute",
+      "description": "Pet lux soba sa đakuzijem u sobi, king-size krevetom i dnevnim delom u Vili Salute u Nišu. Besplatan parking, recepcija 24/7. Od 50 € po noći.",
+      "h1": "Sobe sa <i>đakuzijem</i> u Nišu",
+      "lead": "Pet lux soba u kojima je kada sa hidromasažom u samoj sobi, uz king-size krevet i dnevni deo sa sofom.",
+      "blocks": [
+        [
+          "Đakuzi je u vašoj sobi",
+          "Kada sa hidromasažom stoji u sobi, pored kupatila sa tušem. Nije u zajedničkom delu i ne delite je ni sa kim."
+        ],
+        [
+          "Pet soba, svaka malo drugačija",
+          "Lux sobe su brojevi 7, 8, 9, 10 i 11. Razlikuju se po nameštaju i bojama: plavi pliš i zelena u jednoj, krem tonovi i drvena pregrada u drugoj."
+        ],
+        [
+          "Za dvoje, i kad stignete kasno",
+          "Lux soba je za dve osobe. Recepcija radi 24 sata, a parking je besplatan, pa možete doći i posle ponoći."
+        ],
+        [
+          "Cena",
+          "Sobe 7, 8 i 10 od 50 €, sobe 9 i 11 od 60 € po noći. Tačan iznos za vaše datume vidite u kalendaru rezervacija."
+        ]
+      ],
+      "roomsH": "Sobe sa đakuzijem i bez njega"
+    },
+    "porodice": {
+      "title": "Smeštaj za porodice u Nišu – soba za 5, parking | Vila Salute",
+      "description": "Porodična soba za pet osoba i trokrevetne sobe u Vili Salute u Nišu: sopstveno kupatilo, besplatan parking, recepcija 24/7. Od 33 € po noći.",
+      "h1": "Smeštaj <i>za porodice</i> u Nišu",
+      "lead": "Porodična soba sa pet kreveta i dve trokrevetne sobe, sve sa sopstvenim kupatilom. Parking je besplatan, recepcija radi 24 sata.",
+      "blocks": [
+        [
+          "Jedna soba za celu porodicu",
+          "Porodična soba (broj 1) prima do pet osoba. Deo kreveta je na sprat, kao na fotografijama, pa ostaje mesta za prtljag i ormar."
+        ],
+        [
+          "Za porodicu od troje",
+          "Trokrevetne sobe (brojevi 4 i 5) imaju bračni i jedan singl krevet, sopstveno kupatilo sa tušem, klimu i TV."
+        ],
+        [
+          "Auto ostaje kod kuće",
+          "Privatni parking je besplatan za goste. Prtljag čuvamo pre prijave i posle odjave, ako ostajete u gradu."
+        ],
+        [
+          "Deca i krevetac za bebu",
+          "Uslovi za decu: [OD KLIJENTA]. Krevetac za bebu: [OD KLIJENTA]. Ako vam nešto treba, napišite u napomeni pri rezervaciji."
+        ]
+      ],
+      "roomsH": "Sobe za porodice"
+    }
+  }
+}

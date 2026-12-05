@@ -1,0 +1,825 @@
+{
+ "lux-soba-dzakuzi-01": {
+  "kat": "lux",
+  "napomena": "soba 11 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-11/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-02": {
+  "kat": "lux",
+  "napomena": "soba 11 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-11/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-03": {
+  "kat": "lux",
+  "napomena": "soba 11 – pogled ka kupatilu",
+  "izvor": "slike_original/sajt/soba-11/3.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-04": {
+  "kat": "lux",
+  "napomena": "soba 11 – spavaći deo",
+  "izvor": "slike_original/booking/vila-salute-01.jpg",
+  "w": 1280,
+  "h": 854,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "lux-soba-dzakuzi-05": {
+  "kat": "lux",
+  "napomena": "soba 11 – krevet",
+  "izvor": "slike_original/sajt/soba-11/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-06": {
+  "kat": "lux",
+  "napomena": "soba 11 – krevet",
+  "izvor": "slike_original/sajt/soba-11/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-07": {
+  "kat": "lux",
+  "napomena": "soba 11 – krevet i TV (Booking, = sajt 11/6)",
+  "izvor": "slike_original/booking/vila-salute-02.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "lux-soba-dzakuzi-08": {
+  "kat": "lux",
+  "napomena": "soba 11 – đakuzi (Booking, = sajt 11/7)",
+  "izvor": "slike_original/booking/vila-salute-07.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "lux-soba-dzakuzi-09": {
+  "kat": "lux",
+  "napomena": "soba 9 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-9/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-10": {
+  "kat": "lux",
+  "napomena": "soba 9 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-9/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-11": {
+  "kat": "lux",
+  "napomena": "soba 9 – krevet i TV (Booking, = sajt 9/3)",
+  "izvor": "slike_original/booking/vila-salute-03.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "lux-soba-dzakuzi-12": {
+  "kat": "lux",
+  "napomena": "soba 9 – krevet i dnevni deo",
+  "izvor": "slike_original/sajt/soba-9/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-13": {
+  "kat": "lux",
+  "napomena": "soba 9 – krevet i đakuzi",
+  "izvor": "slike_original/sajt/soba-9/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-14": {
+  "kat": "lux",
+  "napomena": "soba 9 – detalj kreveta",
+  "izvor": "slike_original/sajt/soba-9/6.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-15": {
+  "kat": "lux",
+  "napomena": "soba 9 – krevet i đakuzi",
+  "izvor": "slike_original/sajt/soba-9/7.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-16": {
+  "kat": "lux",
+  "napomena": "soba 9 – đakuzi",
+  "izvor": "slike_original/sajt/soba-9/8.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-17": {
+  "kat": "lux",
+  "napomena": "soba 8 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-8/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-18": {
+  "kat": "lux",
+  "napomena": "soba 8 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-8/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-19": {
+  "kat": "lux",
+  "napomena": "soba 8 – krevet i đakuzi",
+  "izvor": "slike_original/sajt/soba-8/3.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-20": {
+  "kat": "lux",
+  "napomena": "soba 8 – TV zid",
+  "izvor": "slike_original/sajt/soba-8/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-21": {
+  "kat": "lux",
+  "napomena": "soba 10 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-10/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-22": {
+  "kat": "lux",
+  "napomena": "soba 10 – krevet",
+  "izvor": "slike_original/sajt/soba-10/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-23": {
+  "kat": "lux",
+  "napomena": "soba 10 – krevet",
+  "izvor": "slike_original/sajt/soba-10/3.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-24": {
+  "kat": "lux",
+  "napomena": "soba 10 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-10/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-25": {
+  "kat": "lux",
+  "napomena": "soba 7 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-7/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-26": {
+  "kat": "lux",
+  "napomena": "soba 7 – dnevni deo",
+  "izvor": "slike_original/sajt/soba-7/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-soba-dzakuzi-27": {
+  "kat": "lux",
+  "napomena": "soba 7 – krevet i đakuzi (Booking, = sajt 7/3)",
+  "izvor": "slike_original/booking/vila-salute-05.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "lux-soba-dzakuzi-28": {
+  "kat": "lux",
+  "napomena": "soba 7 – đakuzi",
+  "izvor": "slike_original/sajt/soba-7/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-01": {
+  "kat": "kupatilo",
+  "napomena": "soba 11",
+  "izvor": "slike_original/sajt/soba-11/8.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-02": {
+  "kat": "kupatilo",
+  "napomena": "soba 11",
+  "izvor": "slike_original/sajt/soba-11/9.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-03": {
+  "kat": "kupatilo",
+  "napomena": "soba 9",
+  "izvor": "slike_original/sajt/soba-9/11.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-04": {
+  "kat": "kupatilo",
+  "napomena": "soba 9",
+  "izvor": "slike_original/sajt/soba-9/12.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-05": {
+  "kat": "kupatilo",
+  "napomena": "soba 9",
+  "izvor": "slike_original/sajt/soba-9/13.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-06": {
+  "kat": "kupatilo",
+  "napomena": "soba 8",
+  "izvor": "slike_original/sajt/soba-8/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-07": {
+  "kat": "kupatilo",
+  "napomena": "soba 8",
+  "izvor": "slike_original/sajt/soba-8/6.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-08": {
+  "kat": "kupatilo",
+  "napomena": "soba 10",
+  "izvor": "slike_original/sajt/soba-10/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-09": {
+  "kat": "kupatilo",
+  "napomena": "soba 10",
+  "izvor": "slike_original/sajt/soba-10/6.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "lux-kupatilo-10": {
+  "kat": "kupatilo",
+  "napomena": "soba 7",
+  "izvor": "slike_original/sajt/soba-7/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "romanticna-soba-01": {
+  "kat": "romanticna",
+  "napomena": "soba 6 (Booking, = sajt 6/1)",
+  "izvor": "slike_original/booking/vila-salute-06.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "romanticna-soba-02": {
+  "kat": "romanticna",
+  "napomena": "soba 6",
+  "izvor": "slike_original/sajt/soba-6/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "porodicna-soba-01": {
+  "kat": "porodicna",
+  "napomena": "soba 1 (Booking, = sajt 1/1)",
+  "izvor": "slike_original/booking/vila-salute-15.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "porodicna-soba-02": {
+  "kat": "porodicna",
+  "napomena": "soba 1 (Booking, = sajt 1/2)",
+  "izvor": "slike_original/booking/vila-salute-14.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "porodicna-soba-03": {
+  "kat": "porodicna",
+  "napomena": "soba 1 (Booking, = sajt 1/3)",
+  "izvor": "slike_original/booking/vila-salute-12.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "porodicna-kupatilo-01": {
+  "kat": "kupatilo",
+  "napomena": "soba 1 (Booking, = sajt 1/4)",
+  "izvor": "slike_original/booking/vila-salute-13.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "porodicna-kupatilo-02": {
+  "kat": "kupatilo",
+  "napomena": "soba 1",
+  "izvor": "slike_original/sajt/soba-1/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "trokrevetna-soba-01": {
+  "kat": "trokrevetna",
+  "napomena": "soba 4 (Booking, = sajt 4/1)",
+  "izvor": "slike_original/booking/vila-salute-09.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "trokrevetna-soba-02": {
+  "kat": "trokrevetna",
+  "napomena": "soba 4 (Booking, = sajt 4/2)",
+  "izvor": "slike_original/booking/vila-salute-08.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "trokrevetna-soba-03": {
+  "kat": "trokrevetna",
+  "napomena": "soba 5",
+  "izvor": "slike_original/sajt/soba-5/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "trokrevetna-soba-04": {
+  "kat": "trokrevetna",
+  "napomena": "soba 5",
+  "izvor": "slike_original/sajt/soba-5/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "trokrevetna-kupatilo-01": {
+  "kat": "kupatilo",
+  "napomena": "soba 4 (Booking, = sajt 4/3)",
+  "izvor": "slike_original/booking/vila-salute-11.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "trokrevetna-kupatilo-02": {
+  "kat": "kupatilo",
+  "napomena": "soba 4 (Booking, = sajt 4/4)",
+  "izvor": "slike_original/booking/vila-salute-10.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "trokrevetna-kupatilo-03": {
+  "kat": "kupatilo",
+  "napomena": "soba 5",
+  "izvor": "slike_original/sajt/soba-5/3.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "trokrevetna-kupatilo-04": {
+  "kat": "kupatilo",
+  "napomena": "soba 5",
+  "izvor": "slike_original/sajt/soba-5/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-soba-01": {
+  "kat": "dvokrevetna",
+  "napomena": "soba 2",
+  "izvor": "slike_original/sajt/soba-2/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-soba-02": {
+  "kat": "dvokrevetna",
+  "napomena": "soba 2",
+  "izvor": "slike_original/sajt/soba-2/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-soba-03": {
+  "kat": "dvokrevetna",
+  "napomena": "soba 2 – radni sto i ulaz",
+  "izvor": "slike_original/sajt/soba-2/3.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-soba-04": {
+  "kat": "dvokrevetna",
+  "napomena": "soba 3",
+  "izvor": "slike_original/sajt/soba-3/1.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-soba-05": {
+  "kat": "dvokrevetna",
+  "napomena": "soba 3",
+  "izvor": "slike_original/sajt/soba-3/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-soba-06": {
+  "kat": "dvokrevetna",
+  "napomena": "soba 3",
+  "izvor": "slike_original/sajt/soba-3/3.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-kupatilo-01": {
+  "kat": "kupatilo",
+  "napomena": "soba 2",
+  "izvor": "slike_original/sajt/soba-2/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-kupatilo-02": {
+  "kat": "kupatilo",
+  "napomena": "soba 2",
+  "izvor": "slike_original/sajt/soba-2/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-kupatilo-03": {
+  "kat": "kupatilo",
+  "napomena": "soba 3",
+  "izvor": "slike_original/sajt/soba-3/4.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-kupatilo-04": {
+  "kat": "kupatilo",
+  "napomena": "soba 3",
+  "izvor": "slike_original/sajt/soba-3/5.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "dvokrevetna-kupatilo-05": {
+  "kat": "kupatilo",
+  "napomena": "soba 3",
+  "izvor": "slike_original/sajt/soba-3/6.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "zgrada-spolja-1": {
+  "kat": "objekat",
+  "napomena": "fasada noću, natpis Vila Salute",
+  "izvor": "slike_original/booking/vila-salute-16.jpg",
+  "w": 774,
+  "h": 774,
+  "sirine": [
+   774
+  ]
+ },
+ "zgrada-spolja-2": {
+  "kat": "objekat",
+  "napomena": "ulaz uveče",
+  "izvor": "slike_original/booking/vila-salute-27.jpg",
+  "w": 774,
+  "h": 774,
+  "sirine": [
+   774
+  ]
+ },
+ "zgrada-spolja-3": {
+  "kat": "objekat",
+  "napomena": "fasada danju, suncobran",
+  "izvor": "slike_original/booking/vila-salute-20.jpg",
+  "w": 1280,
+  "h": 880,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "dvoriste-1": {
+  "kat": "objekat",
+  "napomena": "popločano dvorište sa zelenilom",
+  "izvor": "slike_original/booking/vila-salute-28.jpg",
+  "w": 1200,
+  "h": 900,
+  "sirine": [
+   800,
+   1200
+  ]
+ },
+ "recepcija-1": {
+  "kat": "objekat",
+  "napomena": "prijemni prostor – frižider, aparat za kafu",
+  "izvor": "slike_original/booking/vila-salute-35.jpg",
+  "w": 900,
+  "h": 900,
+  "sirine": [
+   800,
+   900
+  ]
+ },
+ "ulaz-hodnik-1": {
+  "kat": "objekat",
+  "napomena": "ulazni hol i stepenice",
+  "izvor": "slike_original/sajt/soba-9/9.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "stepeniste-1": {
+  "kat": "objekat",
+  "napomena": "stepenište",
+  "izvor": "slike_original/sajt/soba-9/10.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ },
+ "detalj-orhideja-1": {
+  "kat": "objekat",
+  "napomena": "detalj, pogled kroz prozor",
+  "izvor": "slike_original/booking/vila-salute-26.jpg",
+  "w": 1242,
+  "h": 900,
+  "sirine": [
+   800,
+   1242
+  ]
+ },
+ "detalj-vrata-1": {
+  "kat": "objekat",
+  "napomena": "detalj vrata sobe",
+  "izvor": "slike_original/booking/vila-salute-30.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "hero-lux-soba": {
+  "kat": "lux",
+  "napomena": "soba 9 – hero (Booking, = sajt 9/3), q90 + izoštravanje",
+  "izvor": "slike_original/booking/vila-salute-03.jpg",
+  "w": 1280,
+  "h": 853,
+  "sirine": [
+   800,
+   1280
+  ]
+ },
+ "hero-lux-dnevni": {
+  "kat": "lux",
+  "napomena": "soba 11 – dnevni deo, hero kandidat, q90 + izoštravanje",
+  "izvor": "slike_original/sajt/soba-11/2.webp",
+  "w": 1024,
+  "h": 683,
+  "sirine": [
+   800,
+   1024
+  ]
+ }
+}

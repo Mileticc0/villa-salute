@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smer A · Noćni dolazak – Vila Salute</title>
+<meta name="description" content="Predlog dizajna početne stranice – Vila Salute, Niš. Interni predlog agencije Avella.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17120E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Manrope:wght@400;500;600&display=swap">
+<!-- Predlog: fontovi se u finalnoj verziji hostuju lokalno (preload + swap). -->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%;height:auto}
+picture{display:block;overflow:hidden}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+ul{margin:0;padding:0;list-style:none}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--focus,var(--accent));outline-offset:3px;border-radius:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:min(100% - 2*var(--gut), 1200px);margin-inline:auto}
+:root{--gut:20px;--head:64px}
+@media (min-width:768px){:root{--gut:40px;--head:76px}}
+.site-head{position:sticky;top:0;z-index:50;height:var(--head);background:var(--head-bg);color:var(--head-ink);border-bottom:1px solid var(--line)}
+.head-row{height:100%;display:flex;align-items:center;gap:24px}
+.logo{display:flex;align-items:center;color:inherit;text-decoration:none;margin-right:auto;min-height:44px}
+.logo svg{height:30px;width:auto}
+.nav ul{display:flex;gap:28px}
+.nav a{text-decoration:none;font-size:.9375rem;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 6px)/0 1px no-repeat;transition:background-size .25s cubic-bezier(.2,.8,.2,1)}
+.nav a:hover,.nav a[aria-current="page"]{background-size:100% 1px}
+.nav{display:flex;align-items:center;gap:32px}
+.lang{display:flex;gap:6px;font-size:.875rem;color:var(--muted)}
+.lang a{text-decoration:none;padding:10px 2px}
+.lang a[aria-current="true"]{color:var(--head-ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;background:var(--accent);color:var(--on-accent);text-decoration:none;font:500 1rem/1 var(--sans);letter-spacing:.01em;border:0;border-radius:var(--radius);transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.btn:hover{background:var(--accent-hover)}
+.btn:active{transform:scale(.97)}
+.btn svg,.link svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.btn:hover svg,.link:hover svg{transform:translateX(3px)}
+.btn-head{min-height:44px;padding:0 20px;font-size:.9375rem}
+.burger{display:none}
+@media (max-width:1023px){
+  .nav{position:fixed;inset:var(--head) 0 0 0;background:var(--bg);color:var(--ink);flex-direction:column;align-items:flex-start;padding:32px var(--gut);gap:24px;visibility:hidden;opacity:0;transition:opacity .2s,visibility 0s .2s}
+  .menu-open .nav{visibility:visible;opacity:1;transition:opacity .2s}
+  .menu-open body{overflow:hidden}
+  .nav ul{flex-direction:column;gap:4px}
+  .nav ul a{font:400 2rem/1.2 var(--serif);display:block;padding:8px 0}
+  .burger{display:inline-flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;padding:0 10px;background:none;border:0;color:inherit;cursor:pointer}
+  .burger i{display:block;height:1.5px;background:currentColor;transition:transform .2s,opacity .2s}
+  .burger[aria-expanded="true"] i:nth-child(2){transform:translateY(7.5px) rotate(45deg)}
+  .burger[aria-expanded="true"] i:nth-child(3){opacity:0}
+  .burger[aria-expanded="true"] i:nth-child(4){transform:translateY(-7.5px) rotate(-45deg)}
+  .btn-head{display:none}
+}
+.actionbar{display:none}
+@media (max-width:767px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .actionbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bar-bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .actionbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:64px;text-decoration:none;font-size:.9375rem;font-weight:500;color:var(--bar-ink)}
+  .actionbar a+a{border-left:1px solid var(--line)}
+  .actionbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6}
+  .actionbar .ab-main{background:var(--accent);color:var(--on-accent);border-left:0}
+  .actionbar{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+  .actionbar.skriven{transform:translateY(100%)}
+}
+.link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.ph{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+a:hover .ph img,a:focus-visible .ph img{transform:scale(1.03)}
+.ph img{transition:transform .5s cubic-bezier(.2,.8,.2,1);width:100%;height:100%;object-fit:cover}
+[data-enter]{animation:enter .7s cubic-bezier(.2,.8,.2,1) both}
+[data-enter="2"]{animation-delay:.08s}[data-enter="3"]{animation-delay:.16s}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.site-foot{padding:56px 0 48px;border-top:1px solid var(--line);font-size:.9375rem;color:var(--muted)}
+.foot-grid{display:grid;gap:24px}
+@media (min-width:768px){.foot-grid{grid-template-columns:repeat(3,1fr)}}
+.foot-name{font:400 1.5rem/1.2 var(--serif);color:var(--ink);margin-bottom:8px}
+.site-foot a{text-decoration:none;color:var(--ink)}
+.site-foot a:hover{text-decoration:underline}
+.price{font-variant-numeric:tabular-nums lining-nums}
+
+:root{--bg:#17120E;--surface:#211A14;--ink:#F2EADF;--muted:#B9AC9A;--line:#3A3027;--accent:#E3A857;--accent-hover:#EDB96F;--on-accent:#1A120A;
+--serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--radius:2px;--head-bg:#17120E;--head-ink:#F2EADF;--bar-bg:#211A14;--bar-ink:#F2EADF}
+.hero{position:relative;min-height:calc(100svh - var(--head));display:grid;align-items:end}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{height:100%}
+.hero-panel{position:relative;background:var(--bg);padding:28px 24px 32px;margin:0 0 0 0;max-width:600px}
+.hero-wrap{position:relative;padding-bottom:0}
+.hero h1{font:300 clamp(2.4rem,6.2vw,4.6rem)/1.02 var(--serif);letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p{margin:18px 0 26px;color:var(--muted);font-size:1.0625rem;max-width:44ch}
+@media (min-width:768px){.hero-panel{padding:44px 48px 48px}}
+@media (max-width:767px){.hero{display:block;min-height:0}.hero .ph{position:relative;height:56svh}.hero-wrap{width:100%}.hero-panel{padding:28px var(--gut) 36px}.hero .btn{width:100%}}
+.sec{padding:96px 0}
+@media (max-width:767px){.sec{padding:64px 0}}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+.sec-head h2{font:300 clamp(2rem,4vw,3.2rem)/1.05 var(--serif);letter-spacing:-.015em}
+.sec-head p{color:var(--muted);max-width:40ch}
+.rooms{border-top:1px solid var(--line)}
+.room{display:grid;gap:20px;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:center}
+@media (min-width:900px){.room{grid-template-columns:120px 1fr 380px;gap:40px;padding:32px 0}}
+.room .nums{font:400 .875rem/1.4 var(--sans);color:var(--accent);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.room .nums b{display:block;font:300 2.6rem/1 var(--serif);color:var(--ink);letter-spacing:0}
+.room h3{font:400 clamp(1.5rem,2.6vw,2.1rem)/1.15 var(--serif)}
+.room .facts{margin-top:10px;color:var(--muted)}
+.room .row2{display:flex;gap:24px;align-items:center;margin-top:14px}
+.room .row2 .price{font-size:1.125rem;color:var(--ink)}
+.room .row2 .link{color:var(--accent)}
+.room .ph{aspect-ratio:3/2;order:-1}
+@media (min-width:900px){.room .ph{order:0}}
+.room:hover h3{color:var(--accent)}
+.quote-lead{font:300 clamp(1.6rem,3.2vw,2.6rem)/1.25 var(--serif);max-width:28ch;letter-spacing:-.01em}
+.who{margin-top:20px;color:var(--muted);font-size:.9375rem}
+.who b{color:var(--ink);font-weight:600}
+.revs{display:grid;gap:0;margin-top:64px;border-top:1px solid var(--line)}
+@media (min-width:768px){.revs{grid-template-columns:1fr 1fr;column-gap:48px}}
+.revs li{padding:28px 0;border-bottom:1px solid var(--line)}
+.revs q{font-size:1.0625rem;quotes:"„" "“"}
+.src{margin-top:48px;font-size:.875rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#glavno">Preskoči na sadržaj</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#" aria-label="Vila Salute, početna"><svg viewBox="0 0 220 40" role="img" aria-label="Vila Salute"><text x="0" y="29" font-family="Fraunces" font-size="30" font-weight="400" fill="currentColor" >Vila Salute</text></svg></a>
+    <nav class="nav" id="meni" aria-label="Glavni meni">
+      <ul><li><a href="#sobe">Sobe</a></li><li><a href="#">Cene</a></li><li><a href="#">Sadržaji</a></li><li><a href="#">Galerija</a></li><li><a href="#">Lokacija</a></li><li><a href="#">Kontakt</a></li></ul>
+      <div class="lang"><a href="#" aria-current="true" lang="sr">SR</a><span aria-hidden="true">|</span><a href="#" lang="en">EN</a></div>
+    </nav>
+    <a class="btn btn-head" href="#">Rezerviši</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="meni"><span class="sr">Meni</span><i></i><i></i><i></i></button>
+  </div>
+</header>
+<main id="glavno">
+
+<section class="hero" aria-labelledby="h1">
+  <picture class="ph"><source type="image/webp" srcset="../assets/img/lux-soba-dzakuzi-04-800.webp 800w, ../assets/img/lux-soba-dzakuzi-04-1280.webp 1280w" sizes="100vw"><img src="../assets/img/lux-soba-dzakuzi-04-800.jpg" srcset="../assets/img/lux-soba-dzakuzi-04-800.jpg 800w, ../assets/img/lux-soba-dzakuzi-04-1280.jpg 1280w" sizes="100vw" width="1280" height="854" alt="Lux soba sa đakuzijem u Vili Salute u Nišu, uveče pod toplim svetlom" fetchpriority="high"></picture>
+  <div class="wrap hero-wrap"><div class="hero-panel">
+    <h1 id="h1" data-enter>Smeštaj u Nišu, <em>budni smo</em> i&nbsp;kad stignete u&nbsp;ponoć</h1>
+    <p data-enter="2">Jedanaest soba, besplatan parking i recepcija 24/7, tri kilometra od aerodroma.</p>
+    <a class="btn" href="#" data-enter="3">Rezerviši sobu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+  </div></div>
+</section>
+<section class="sec" id="sobe" aria-labelledby="h-sobe">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-sobe">Pet tipova soba, jedanaest vrata</h2><p>Svaka soba ima svoje kupatilo, klimu, TV i aparat za kafu i čaj.</p></div>
+    <div class="rooms">
+<a class="room" href="#">
+  <p class="nums"><b>5</b>soba · br. 7, 8, 9, 10, 11</p>
+  <div><h3>Lux soba sa đakuzijem</h3><p class="facts">2 osobe · King-size krevet i dnevni deo · Đakuzi u sobi</p>
+  <div class="row2"><span class="price">od 50 €</span><!-- POTVRDITI CENE: sa starog sajta, period nije naveden --><span class="link">Pogledaj sobu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div>
+  <picture class="ph"><source type="image/webp" srcset="../assets/img/lux-soba-dzakuzi-13-800.webp 800w, ../assets/img/lux-soba-dzakuzi-13-1024.webp 1024w" sizes="(min-width:900px) 380px, 100vw"><img src="../assets/img/lux-soba-dzakuzi-13-800.jpg" srcset="../assets/img/lux-soba-dzakuzi-13-800.jpg 800w, ../assets/img/lux-soba-dzakuzi-13-1024.jpg 1024w" sizes="(min-width:900px) 380px, 100vw" width="1024" height="683" alt="Lux soba sa đakuzijem i king-size krevetom u Vili Salute u Nišu" loading="lazy" decoding="async"></picture>
+</a>
+<a class="room" href="#">
+  <p class="nums"><b>1</b>soba · br. 6</p>
+  <div><h3>Romantična dvokrevetna soba</h3><p class="facts">2 osobe · Queen krevet · Balkon</p>
+  <div class="row2"><span class="price">od 38 €</span><!-- POTVRDITI CENE: sa starog sajta, period nije naveden --><span class="link">Pogledaj sobu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div>
+  <picture class="ph"><source type="image/webp" srcset="../assets/img/romanticna-soba-01-800.webp 800w, ../assets/img/romanticna-soba-01-1280.webp 1280w" sizes="(min-width:900px) 380px, 100vw"><img src="../assets/img/romanticna-soba-01-800.jpg" srcset="../assets/img/romanticna-soba-01-800.jpg 800w, ../assets/img/romanticna-soba-01-1280.jpg 1280w" sizes="(min-width:900px) 380px, 100vw" width="1280" height="853" alt="Romantična dvokrevetna soba sa queen krevetom u Vili Salute u Nišu" loading="lazy" decoding="async"></picture>
+</a>
+<a class="room" href="#">
+  <p class="nums"><b>1</b>soba · br. 1</p>
+  <div><h3>Porodična soba</h3><p class="facts">5 osoba · Pet kreveta · Sopstveno kupatilo</p>
+  <div class="row2"><span class="price">od 50 €</span><!-- POTVRDITI CENE: sa starog sajta, period nije naveden --><span class="link">Pogledaj sobu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div>
+  <picture class="ph"><source type="image/webp" srcset="../assets/img/porodicna-soba-01-800.webp 800w, ../assets/img/porodicna-soba-01-1280.webp 1280w" sizes="(min-width:900px) 380px, 100vw"><img src="../assets/img/porodicna-soba-01-800.jpg" srcset="../assets/img/porodicna-soba-01-800.jpg 800w, ../assets/img/porodicna-soba-01-1280.jpg 1280w" sizes="(min-width:900px) 380px, 100vw" width="1280" height="853" alt="Porodična soba sa pet kreveta u Vili Salute u Nišu" loading="lazy" decoding="async"></picture>
+</a>
+<a class="room" href="#">
+  <p class="nums"><b>2</b>sobe · br. 4, 5</p>
+  <div><h3>Trokrevetna soba</h3><p class="facts">3 osobe · Bračni i singl krevet · Sopstveno kupatilo</p>
+  <div class="row2"><span class="price">od 33 €</span><!-- POTVRDITI CENE: sa starog sajta, period nije naveden --><span class="link">Pogledaj sobu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div>
+  <picture class="ph"><source type="image/webp" srcset="../assets/img/trokrevetna-soba-01-800.webp 800w, ../assets/img/trokrevetna-soba-01-1280.webp 1280w" sizes="(min-width:900px) 380px, 100vw"><img src="../assets/img/trokrevetna-soba-01-800.jpg" srcset="../assets/img/trokrevetna-soba-01-800.jpg 800w, ../assets/img/trokrevetna-soba-01-1280.jpg 1280w" sizes="(min-width:900px) 380px, 100vw" width="1280" height="853" alt="Trokrevetna soba sa bračnim i singl krevetom u Vili Salute u Nišu" loading="lazy" decoding="async"></picture>
+</a>
+<a class="room" href="#">
+  <p class="nums"><b>2</b>sobe · br. 2, 3</p>
+  <div><h3>Dvokrevetna soba</h3><p class="facts">2 osobe · Dva odvojena kreveta · Sopstveno kupatilo</p>
+  <div class="row2"><span class="price">od 28 €</span><!-- POTVRDITI CENE: sa starog sajta, period nije naveden --><span class="link">Pogledaj sobu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div>
+  <picture class="ph"><source type="image/webp" srcset="../assets/img/dvokrevetna-soba-04-800.webp 800w, ../assets/img/dvokrevetna-soba-04-1024.webp 1024w" sizes="(min-width:900px) 380px, 100vw"><img src="../assets/img/dvokrevetna-soba-04-800.jpg" srcset="../assets/img/dvokrevetna-soba-04-800.jpg 800w, ../assets/img/dvokrevetna-soba-04-1024.jpg 1024w" sizes="(min-width:900px) 380px, 100vw" width="1024" height="683" alt="Dvokrevetna soba sa dva odvojena kreveta u Vili Salute u Nišu" loading="lazy" decoding="async"></picture>
+</a></div>
+  </div>
+</section>
+<section class="sec" aria-labelledby="h-rec" style="background:var(--surface)">
+  <div class="wrap">
+    <h2 id="h-rec" class="sr">Utisci gostiju</h2>
+    <blockquote style="margin:0"><p class="quote-lead">„Boravak je bio apsolutno savršen! Hotel je izuzetno čist, sobe su prostrane, moderno uređene i veoma udobne. Osoblje je neverovatno ljubazno, profesionalno i uvek spremno da pomogne sa osmehom. Lokacija je odlična i dobro povezana sa centrom.“</p><p class="who"><b>Jovanović</b> · Srbija · recenzija sa Booking.com</p></blockquote>
+    <ul class="revs"><li><q lang="sr">Ljubazno osoblje, udoban smeštaj, lepa popločana bašta sa suncobranima, dobar enterijer, pristup objektu, parking-mesto.</q><p class="who"><b>Djulejic</b> · Italija · recenzija sa Booking.com</p></li><li><q lang="en">Perfect! People are very nice and kind, the room is very clean and comfortable. Thank you so much!</q><p class="who"><b>Vieira</b> · Portugal · recenzija sa Booking.com</p></li><li><q lang="en">Clean, 24h front desk, private parking. Good for transit stay.</q><p class="who"><b>Brigitta</b> · Rumunija · recenzija sa Booking.com</p></li><li><q lang="sr">Domaćin vrh, svaka čast. Sve pohvale, uredno, čisto.</q><p class="who"><b>Oliver</b> · Srbija · recenzija sa Booking.com</p></li><li><q lang="sr">Profesionalan odnos osoblja, potpuno transparentno i super komunikacija.</q><p class="who"><b>Milan</b> · Srbija · recenzija sa Booking.com</p></li></ul>
+    <p class="src">Recenzije su prenete doslovno sa Booking.com. <a class="link" href="https://www.booking.com/hotel/rs/guest-house-vila-salute.html" rel="noopener">Sve recenzije na Booking.com</a></p>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div><p class="foot-name">Vila Salute</p><p>Dimitrija Tucovića 153<br>18000 Niš, Srbija</p></div>
+    <div><p><a href="tel:+38118262490">+381 18 262 490</a><br><a href="tel:+381659400200">+381 65 940 0200</a> · Viber · WhatsApp<br><a href="mailto:vilasalutelux@gmail.com">vilasalutelux@gmail.com</a></p></div>
+    <div><p>Recepcija 24/7<br>Odjava do 14:00 <!-- POTVRDITI SA KLIJENTOM --><br>Prijava od [OD KLIJENTA] <!-- OD KLIJENTA --></p></div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Brze akcije">
+  <a href="tel:+38118262490"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.5a11 11 0 0 0 7.1 7.1l1.5-2.1 4.2 1.6V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5Z"/></svg><span>Pozovi</span></a>
+  <a href="viber://chat?number=%2B381659400200"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5Z"/></svg><span>Viber</span></a>
+  <a class="ab-main" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><span>Rezerviši</span></a>
+</nav>
+<script>
+(function(){
+  var b=document.querySelector('.burger'),n=document.getElementById('meni');
+  b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));document.documentElement.classList.toggle('menu-open',!o);});
+  n.addEventListener('click',function(e){if(e.target.closest('a')){b.setAttribute('aria-expanded','false');document.documentElement.classList.remove('menu-open');}});
+  var cta=document.querySelector('.hero .btn'),bar=document.querySelector('.actionbar');
+  if(cta&&bar&&'IntersectionObserver' in window){bar.classList.add('skriven');new IntersectionObserver(function(e){bar.classList.toggle('skriven',e[0].isIntersecting||e[0].boundingClientRect.top>0);}).observe(cta);}
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){b.click();b.focus();}});
+})();
+</script>
+</body>
+</html>

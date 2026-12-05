@@ -1,0 +1,9 @@
+# Javno su dostupni samo .php ulazi u ovom folderu. lib/, data/, config.php – zabranjeno.
+<FilesMatch "^(config|config\.example)\.php$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(lib|data)(/|$) - [F,L]
+</IfModule>
+Header always set X-Robots-Tag "noindex, nofollow"
