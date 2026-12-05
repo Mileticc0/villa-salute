@@ -813,13 +813,74 @@
  },
  "hero-lux-dnevni": {
   "kat": "lux",
-  "napomena": "soba 11 – dnevni deo, hero kandidat, q90 + izoštravanje",
-  "izvor": "slike_original/sajt/soba-11/2.webp",
-  "w": 1024,
-  "h": 683,
+  "napomena": "lux soba – dnevni deo, hero (veća rezolucija od klijenta)",
+  "izvor": "slike_original/sajt-hd/lux-dnevni.webp",
+  "w": 1535,
+  "h": 1024,
   "sirine": [
    800,
-   1024
+   1024,
+   1535
+  ]
+ },
+ "lux-soba-dzakuzi-hd": {
+  "kat": "lux",
+  "napomena": "lux soba – krevet i đakuzi (veća rezolucija od klijenta)",
+  "izvor": "slike_original/sajt-hd/lux-krevet-dzakuzi.webp",
+  "w": 1535,
+  "h": 1024,
+  "sirine": [
+   800,
+   1024,
+   1535
+  ]
+ },
+ "romanticna-soba-hd": {
+  "kat": "romanticna",
+  "napomena": "romantična soba, cvetna tapeta (veća rezolucija od klijenta)",
+  "izvor": "slike_original/sajt-hd/romanticna.webp",
+  "w": 1535,
+  "h": 1024,
+  "sirine": [
+   800,
+   1024,
+   1535
+  ]
+ },
+ "porodicna-soba-hd": {
+  "kat": "porodicna",
+  "napomena": "porodična soba (veća rezolucija od klijenta)",
+  "izvor": "slike_original/sajt-hd/porodicna.webp",
+  "w": 1535,
+  "h": 1024,
+  "sirine": [
+   800,
+   1024,
+   1535
+  ]
+ },
+ "trokrevetna-soba-hd": {
+  "kat": "trokrevetna",
+  "napomena": "trokrevetna soba (veća rezolucija od klijenta)",
+  "izvor": "slike_original/sajt-hd/trokrevetna.webp",
+  "w": 1535,
+  "h": 1024,
+  "sirine": [
+   800,
+   1024,
+   1535
+  ]
+ },
+ "dvokrevetna-soba-hd": {
+  "kat": "dvokrevetna",
+  "napomena": "dvokrevetna soba (veća rezolucija od klijenta)",
+  "izvor": "slike_original/sajt-hd/dvokrevetna.webp",
+  "w": 1535,
+  "h": 1024,
+  "sirine": [
+   800,
+   1024,
+   1535
   ]
  }
 }
