@@ -119,6 +119,7 @@ ROOMS = {
                         gal=_seq('dvokrevetna-soba', [4, 1, 2, 3, 5, 6]) + _seq('dvokrevetna-kupatilo', [1, 2, 3, 4, 5])),
 }
 ROOM_IDS = list(ROOMS)
+HD_IMG = {r: ('lux-soba-dzakuzi-hd' if r == 'lux' else r + '-soba-hd') for r in ROOM_IDS}   # veća rezolucija, lista soba na početnoj
 PRICE_NOTE = '<!-- POTVRDITI CENE: sa starog sajta, period važenja nije naveden -->'
 
 OBJ_ALT = {
@@ -502,9 +503,9 @@ def p_index(lang):
     items = ''.join(f'''<li class="ix-item{" on" if i == 0 else ""}" data-i="{i}"><a href="{url(rid, lang)}" data-cena="{price_txt(ROOMS[rid]["price"], lang)}" data-jed="{units_txt(rid, lang)}">
   <span class="no">0{i + 1}</span><h3>{T["rooms"][rid]["name"]}</h3><span class="price">{price_txt(ROOMS[rid]["price"], lang)}</span>{PRICE_NOTE}
   <p class="facts">{guests_txt(ROOMS[rid]["max"], lang)} · {T["rooms"][rid]["beds"]} · {T["rooms"][rid]["special"]}</p>
-  {pic(ROOMS[rid]["img"], alt(ROOMS[rid]["img"], lang), "100vw", "ph")}
+  {pic(HD_IMG[rid], alt(HD_IMG[rid], lang), "100vw", "ph")}
 </a></li>''' for i, rid in enumerate(ROOM_IDS))
-    stage = ''.join(pic(ROOMS[rid]['img'], '', '(min-width:1000px) 640px, 1px', 'on' if i == 0 else '') for i, rid in enumerate(ROOM_IDS))
+    stage = ''.join(pic(HD_IMG[rid], '', '(min-width:1000px) 640px, 1px', 'on' if i == 0 else '') for i, rid in enumerate(ROOM_IDS))
     facts = ''.join(f'<li>{f}{ICON["star"]}</li>' for f in T['facts'])
     why = ''.join(f'<li><span class="nr">0{i + 1}</span><span>{w}</span></li>' for i, w in enumerate(p['why']))
     bento = ''.join(f'<a href="{url("galerija", lang)}">{pic(n, alt(n, lang), "(min-width:900px) 40vw, 50vw", "ph rv")}</a>'

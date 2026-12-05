@@ -159,8 +159,40 @@ def obradi_hero():
     json.dump(man, open('assets/img/manifest.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
+# ── Fotografije veće rezolucije (1535 px) koje je Mihajlo poslao 5. 12. 2026. ──
+# Pokretanje samo ovog dela:  py tools/obradi_slike.py hd
+HD = 'slike_original/sajt-hd/%s.webp'
+HD_MAPA = [(HD % 'lux-dnevni', 'hero-lux-dnevni', 'lux', 'lux soba – dnevni deo, hero (veća rezolucija od klijenta)'),
+           (HD % 'lux-krevet-dzakuzi', 'lux-soba-dzakuzi-hd', 'lux', 'lux soba – krevet i đakuzi (veća rezolucija od klijenta)'),
+           (HD % 'romanticna', 'romanticna-soba-hd', 'romanticna', 'romantična soba, cvetna tapeta (veća rezolucija od klijenta)'),
+           (HD % 'porodicna', 'porodicna-soba-hd', 'porodicna', 'porodična soba (veća rezolucija od klijenta)'),
+           (HD % 'trokrevetna', 'trokrevetna-soba-hd', 'trokrevetna', 'trokrevetna soba (veća rezolucija od klijenta)'),
+           (HD % 'dvokrevetna', 'dvokrevetna-soba-hd', 'dvokrevetna', 'dvokrevetna soba (veća rezolucija od klijenta)')]
+def obradi_hd():
+    man = json.load(open('assets/img/manifest.json', encoding='utf-8'))
+    for src, ime, kat, nap in HD_MAPA:
+        im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+        w, h = im.size
+        widths = sorted({min(800, w), min(1024, w), w})
+        for f in os.listdir('assets/img'):          # stare veličine istog imena
+            if f.startswith(ime + '-') and f.split('-')[-1].split('.')[0].isdigit():
+                os.remove(os.path.join('assets/img', f))
+        for tw in widths:
+            r = im if tw == w else im.resize((tw, round(h * tw / w)), Image.LANCZOS)
+            r.save(f'assets/img/{ime}-{tw}.webp', 'WEBP', quality=84, method=6)
+            r.save(f'assets/img/{ime}-{tw}.jpg', 'JPEG', quality=84, optimize=True, progressive=True)
+        man[ime] = {'kat': kat, 'napomena': nap, 'izvor': src, 'w': w, 'h': h, 'sirine': widths}
+    json.dump(man, open('assets/img/manifest.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(len(HD_MAPA), 'HD slika gotovo')
+
+
 if __name__ == '__main__':
     import sys
-    if not (len(sys.argv) > 1 and sys.argv[1] == 'hero'):
-        obradi_sve()
-    obradi_hero()
+    arg = sys.argv[1] if len(sys.argv) > 1 else ''
+    if arg == 'hd':
+        obradi_hd()
+    else:
+        if arg != 'hero':
+            obradi_sve()
+        obradi_hero()
+        obradi_hd()
