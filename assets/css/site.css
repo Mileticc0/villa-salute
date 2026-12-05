@@ -136,12 +136,14 @@ li>.inline-link{display:inline-block;padding:12px 0;margin:-12px 0}   /* veća d
 .hero-card>p{margin:20px 0 28px;color:var(--muted);max-width:46ch;animation:cardUp .8s .85s var(--ease-out) both}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;animation:cardUp .8s .95s var(--ease-out) both}
 @media (max-width:767px){
-  .hero{height:auto;min-height:0;padding:8px}
-  .hero-media{height:58svh;min-height:340px;border-radius:18px}
+  /* fotografija počinje odmah ispod trake sa menijem; fotografija + kartica popunjavaju ekran */
+  .hero{height:auto;min-height:100svh;padding:80px 8px 8px;display:flex;flex-direction:column}
+  .hero-media{flex:1 1 auto;height:auto;min-height:240px;border-radius:18px}
+  .ticker{margin-top:24px}
   .hero-card{position:relative;left:auto;bottom:auto;width:auto;margin:-56px 12px 0;padding:28px 22px;border-radius:18px}
   .hero-cta .btn{width:100%}
 }
-@media (max-width:767px) and (max-height:700px){.hero-media{height:44svh;min-height:240px}.hero-card>p{margin:14px 0 20px}}
+@media (max-width:767px) and (max-height:700px){.hero-media{min-height:200px}.hero-card>p{margin:14px 0 20px}}
 
 /* ── zaglavlje unutrašnjih stranica ── */
 .page-head{padding:132px 0 56px}
@@ -163,7 +165,7 @@ li>.inline-link{display:inline-block;padding:12px 0;margin:-12px 0}   /* veća d
 /* ── traka sa činjenicama ── */
 .ticker{display:flex;align-items:center;border-block:1px solid var(--line);margin-top:56px;overflow:hidden}
 .ticker-track{display:flex;flex:none;animation:tick 48s linear infinite}
-.ticker:hover .ticker-track,.ticker.pauza .ticker-track,.ticker.pauza .star{animation-play-state:paused}
+.ticker.pauza .ticker-track,.ticker.pauza .star{animation-play-state:paused}
 .ticker ul{display:flex;flex:none;align-items:center}
 .ticker li{display:flex;align-items:center;gap:36px;padding-right:36px;font:400 clamp(1.8rem,3.4vw,3rem)/1 var(--serif);white-space:nowrap;padding-block:26px}
 .ticker li:nth-child(even){font-style:italic;color:var(--accent)}
